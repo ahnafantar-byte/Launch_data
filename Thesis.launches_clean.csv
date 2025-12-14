@@ -1,0 +1,629 @@
+_id,date,cost,companyName,location,detail,statusRocket,statusMission,causes,phase,isFailure,isSuccess,year
+6927dddbd7cf344df9014201,2014-10-28T22:22:00.000Z,80,Northrop,"LP-0A, Wallops Flight Facility, Virginia, USA",Antares 130 | CRS Orb-3,StatusRetired,Failure,Propulsion,Liftoff Ascent,true,false,2014
+6927dddbd7cf344df9014202,2017-05-25T04:20:00.000Z,7.5,Rocket Lab,"Rocket Lab LC-1A, Māhia Peninsula, New Zealand",Electron | It's a Test,StatusActive,Partial Failure,Ground System Error,Liftoff Ascent,true,false,2017
+6927dddbd7cf344df9014203,2020-07-04T21:19:00.000Z,15,Rocket Lab,"Rocket Lab LC-1A, Māhia Peninsula, New Zealand",Electron/Curie | Pics Or It Didn??¦t Happen,StatusActive,Failure,Electrical connection,Liftoff Ascent,true,false,2020
+6927dddbd7cf344df9014204,2007-03-21T01:10:00.000Z,7,SpaceX,"Omelek Island, Ronald Reagan Ballistic Missile Defense Test Site, Marshall Islands, USA",Falcon 1 | DemoSat,StatusRetired,Failure,GNC,Upper Stage Burn,true,false,2007
+6927dddbd7cf344df9014205,2008-08-03T03:34:00.000Z,7,SpaceX,"Omelek Island, Ronald Reagan Ballistic Missile Defense Test Site, Marshall Islands, USA",Falcon 1 | Flight 3,StatusRetired,Failure,Seperation system,Upper Stage Burn,true,false,2008
+6927dddbd7cf344df9014206,2015-06-28T14:21:00.000Z,56.5,SpaceX,"SLC-40, Cape Canaveral AFS, Florida, USA",Falcon 9 v1.1 | CRS-7,StatusRetired,Failure,Structural,Upper Stage Burn,true,false,2015
+6927dddbd7cf344df9014207,2010-12-25T10:34:00.000Z,47,ISRO,"Second Launch Pad, Satish Dhawan Space Centre, India",GSLV Mk I | GSAT-5P,StatusRetired,Failure,GNC/Avionics,Liftoff Ascent,true,false,2010
+6927dddbd7cf344df9014208,2010-04-15T10:57:00.000Z,47,ISRO,"Second Launch Pad, Satish Dhawan Space Centre, India",GSLV Mk II | GSAT-4,StatusActive,Failure,Propusion,Upper Stage Burn,true,false,2010
+6927dddbd7cf344df9014209,2020-07-10T04:17:00.000Z,28.3,ExPace,"Site 95, Jiuquan Satellite Launch Center, China","Kuaizhou 11 | Jilin-1 02E, CentiSpace-1 S2",StatusActive,Failure,Propulsion,Upper Stage Burn,true,false,2020
+6927dddbd7cf344df901420a,2020-05-25T19:50:00.000Z,12,Virgin Orbit,"Cosmic Girl, Mojave Air and Space Port, California, USA",LauncherOne | Demo Flight,StatusActive,Failure,Propulsion,Upper Stage Burn,true,false,2020
+6927dddbd7cf344df901420b,2020-04-09T11:46:00.000Z,29.15,CASC,"LC-2, Xichang Satellite Launch Center, China",Long March 3B/E | Nusantara Dua,StatusActive,Failure,Propulsion/Control System,Upper Stage Burn,true,false,2020
+6927dddbd7cf344df901420c,2016-08-31T18:50:00.000Z,64.68,CASC,"LC-9, Taiyuan Satellite Launch Center, China",Long March 4C | Gaofen-10,StatusActive,Failure,Propulsion,Upper Stage Burn,true,false,2016
+6927dddbd7cf344df901420d,2019-05-22T22:55:00.000Z,64.68,CASC,"LC-9, Taiyuan Satellite Launch Center, China",Long March 4C | Yaogan Weixing-33,StatusActive,Failure,Propulsion,Upper Stage Burn,true,false,2019
+6927dddbd7cf344df901420e,2011-03-04T10:09:00.000Z,45,Northrop,"SLC-576E, Vandenberg AFB, California, USA","Minotaur C (Taurus) | Glory, KySat-1, Hermes, and Explorer-1 [PRIME]",StatusActive,Failure,Seperation system/Structural,Payload Fairing seperation,true,false,2011
+6927dddbd7cf344df901420f,2009-02-24T09:55:00.000Z,45,Northrop,"SLC-576E, Vandenberg AFB, California, USA",Minotaur C (Taurus) | Orbiting Carbon Observatory,StatusActive,Failure,Seperation system/Avionics-Electrical,Payload Fairing seperation,true,false,2009
+6927dddbd7cf344df9014210,2013-07-02T02:38:00.000Z,65,VKS RF,"Site 81/24, Baikonur Cosmodrome, Kazakhstan","Proton-M/DM-3 | Cosmos 2488, 2489 & 2490",StatusActive,Failure,GNC/Avionics,Liftoff Ascent,true,false,2013
+6927dddbd7cf344df9014211,2017-08-31T13:30:00.000Z,31,ISRO,"First Launch Pad, Satish Dhawan Space Centre, India",PSLV-XL | IRNSS-1H,StatusActive,Failure,Seperation system,Payload Fairing seperation,true,false,2017
+6927dddbd7cf344df9014212,2015-11-04T00:00:00.000Z,15,Sandia,"LP-41, Kauai, Pacific Missile Range Facility","Super Stripy | HiakaSat, STACEM & Others",StatusActive,Failure,GNC,Liftoff Ascent,true,false,2015
+6927dddbd7cf344df9014213,2019-07-11T01:53:00.000Z,37,Arianespace,"ELV-1 (SLV), Guiana Space Centre, French Guiana, France",Vega | Falcon Eye 1,StatusActive,Failure,Propulsion,Upper Stage Burn,true,false,2019
+6927dddbd7cf344df9014214,2018-01-25T22:20:00.000Z,200,Arianespace,"ELA-3, Guiana Space Centre, French Guiana, France",Ariane 5 ECA | SES-14/GOLD & Al Yah-3,StatusActive,Partial Failure,Operation,Orbit Insertion,true,false,2018
+6927dddbd7cf344df9014215,2007-06-15T15:11:00.000Z,109,ULA,"SLC-41, Cape Canaveral AFS, Florida, USA",Atlas V 401 | NROL-30 & NOSS-3,StatusActive,Partial Failure,Propulsion,Orbit Insertion,true,false,2007
+6927dddbd7cf344df9014216,2012-10-08T00:35:00.000Z,59.5,SpaceX,"SLC-40, Cape Canaveral AFS, Florida, USA",Falcon 9 v1.0 | CRS-1,StatusRetired,Partial Failure,Propusion/GNC,Liftoff Ascent,true,false,2012
+6927dddbd7cf344df9014217,2007-09-02T12:51:00.000Z,47,ISRO,"Second Launch Pad, Satish Dhawan Space Centre, India",GSLV Mk I | INSAT-4CR,StatusRetired,Partial Failure,Propulsion,Orbit Insertion,true,false,2007
+6927dddbd7cf344df9014218,2016-12-28T03:23:00.000Z,29.75,CASC,"LC-9, Taiyuan Satellite Launch Center, China","Long March 2D | SuperView-1 1, 2 & Bayi Kepu 1",StatusActive,Partial Failure,Proplusion/GNC,Upper Stage Burn,true,false,2016
+6927dddbd7cf344df9014219,2017-06-18T16:12:00.000Z,29.15,CASC,"LC-2, Xichang Satellite Launch Center, China",Long March 3B/E | ChinaSat 9A,StatusActive,Partial Failure,GNC,Orbit Insertion,true,false,2017
+6927dddbd7cf344df901421a,2011-02-01T14:00:00.000Z,41.8,VKS RF,"Site 133/3, Plesetsk Cosmodrome, Russia",Rokot/Briz KM | Cosmos 2470,StatusRetired,Partial Failure,GNC,Upper Stage Burn,true,false,2011
+6927dddbd7cf344df901421b,2013-01-15T16:24:00.000Z,41.8,VKS RF,"Site 133/3, Plesetsk Cosmodrome, Russia",Rokot/Briz KM | Cosmos 2482 to 2484,StatusRetired,Partial Failure,GNC,Upper Stage Burn,true,false,2013
+6927dddbd7cf344df901421c,2017-07-14T06:36:00.000Z,48.5,Roscosmos,"Site 31/6, Baikonur Cosmodrome, Kazakhstan",Soyuz 2.1a/Fregat | Kanopus-V IK & Rideshares,StatusActive,Partial Failure,GNC,Upper Stage Burn,true,false,2017
+6927dddbd7cf344df901421d,2016-09-01T13:07:00.000Z,62,SpaceX,"SLC-40, Cape Canaveral AFS, Florida, USA",Falcon 9 Block 3 | AMOS-6,StatusRetired,Prelaunch Failure,Avionics/Propulsion/Structural,Pre Launch,true,false,2016
+6927dddbd7cf344df901421e,2013-04-21T21:00:00.000Z,80,Northrop,"LP-0A, Wallops Flight Facility, Virginia, USA",Antares 110 | Antares A-ONE,StatusRetired,Success,,,false,true,2013
+6927dddbd7cf344df901421f,2013-09-13T14:58:00.000Z,80,Northrop,"LP-0A, Wallops Flight Facility, Virginia, USA",Antares 110 | CRS Orb-D1,StatusRetired,Success,,,false,true,2013
+6927dddbd7cf344df9014220,2014-01-09T18:07:00.000Z,80,Northrop,"LP-0A, Wallops Flight Facility, Virginia, USA",Antares 120 | CRS Orb-1,StatusRetired,Success,,,false,true,2014
+6927dddbd7cf344df9014221,2014-07-13T16:52:00.000Z,80,Northrop,"LP-0A, Wallops Flight Facility, Virginia, USA",Antares 120 | CRS Orb-2,StatusRetired,Success,,,false,true,2014
+6927dddbd7cf344df9014222,2018-11-17T09:01:00.000Z,85,Northrop,"LP-0A, Wallops Flight Facility, Virginia, USA",Antares 230 | CRS NG-10,StatusRetired,Success,,,false,true,2018
+6927dddbd7cf344df9014223,2019-04-17T20:46:00.000Z,85,Northrop,"LP-0A, Wallops Flight Facility, Virginia, USA",Antares 230 | CRS NG-11,StatusRetired,Success,,,false,true,2019
+6927dddbd7cf344df9014224,2016-10-17T23:45:00.000Z,85,Northrop,"LP-0A, Wallops Flight Facility, Virginia, USA",Antares 230 | CRS OA-5,StatusRetired,Success,,,false,true,2016
+6927dddbd7cf344df9014225,2017-11-12T12:19:00.000Z,85,Northrop,"LP-0A, Wallops Flight Facility, Virginia, USA",Antares 230 | CRS OA-8E,StatusRetired,Success,,,false,true,2017
+6927dddbd7cf344df9014226,2018-05-21T04:44:00.000Z,85,Northrop,"LP-0A, Wallops Flight Facility, Virginia, USA",Antares 230 | CRS OA-9E,StatusRetired,Success,,,false,true,2018
+6927dddbd7cf344df9014227,2019-11-02T13:59:00.000Z,85,Northrop,"LP-0A, Wallops Flight Facility, Virginia, USA",Antares 230+ | CRS NG-12,StatusActive,Success,,,false,true,2019
+6927dddbd7cf344df9014228,2020-02-15T20:21:00.000Z,85,Northrop,"LP-0A, Wallops Flight Facility, Virginia, USA",Antares 230+ | CRS NG-13,StatusActive,Success,,,false,true,2020
+6927dddbd7cf344df9014229,2009-10-28T15:30:00.000Z,450,NASA,"LC-39B, Kennedy Space Center, Florida, USA",Ares 1-X | Ares 1-X Test Flight,StatusRetired,Success,,,false,true,2009
+6927dddbd7cf344df901422a,2014-02-06T21:30:00.000Z,200,Arianespace,"ELA-3, Guiana Space Centre, French Guiana, France","Ariane 5 ECA | ABS-2, Athena-Fidus",StatusActive,Success,,,false,true,2014
+6927dddbd7cf344df901422b,2013-07-25T19:54:00.000Z,200,Arianespace,"ELA-3, Guiana Space Centre, French Guiana, France","Ariane 5 ECA | Alphasat I-XL, INSAT-3D",StatusActive,Success,,,false,true,2013
+6927dddbd7cf344df901422c,2009-10-01T21:59:00.000Z,200,Arianespace,"ELA-3, Guiana Space Centre, French Guiana, France",Ariane 5 ECA | Amazonas 2 & COMSATBw-1,StatusActive,Success,,,false,true,2009
+6927dddbd7cf344df901422d,2013-02-07T21:36:00.000Z,200,Arianespace,"ELA-3, Guiana Space Centre, French Guiana, France","Ariane 5 ECA | Amazonas-3, Azerspace-1 (Africasat-1A)",StatusActive,Success,,,false,true,2013
+6927dddbd7cf344df901422e,2015-11-10T21:34:00.000Z,200,Arianespace,"ELA-3, Guiana Space Centre, French Guiana, France","Ariane 5 ECA | Arabsat 6B, GSAT-15",StatusActive,Success,,,false,true,2015
+6927dddbd7cf344df901422f,2010-06-26T21:41:00.000Z,200,Arianespace,"ELA-3, Guiana Space Centre, French Guiana, France","Ariane 5 ECA | Arabsat-5A, COMS-1",StatusActive,Success,,,false,true,2010
+6927dddbd7cf344df9014230,2011-09-21T21:38:00.000Z,200,Arianespace,"ELA-3, Guiana Space Centre, French Guiana, France","Ariane 5 ECA | Arabsat-5C, SES-2",StatusActive,Success,,,false,true,2011
+6927dddbd7cf344df9014231,2007-05-04T22:29:00.000Z,200,Arianespace,"ELA-3, Guiana Space Centre, French Guiana, France",Ariane 5 ECA | Astra 1L & Galaxy 17,StatusActive,Success,,,false,true,2007
+6927dddbd7cf344df9014232,2011-08-06T22:52:00.000Z,200,Arianespace,"ELA-3, Guiana Space Centre, French Guiana, France","Ariane 5 ECA | Astra 1N, BSAT-3C (JCSAT-110R)",StatusActive,Success,,,false,true,2011
+6927dddbd7cf344df9014233,2012-09-28T21:18:00.000Z,200,Arianespace,"ELA-3, Guiana Space Centre, French Guiana, France","Ariane 5 ECA | Astra 2F, GSAT-10",StatusActive,Success,,,false,true,2012
+6927dddbd7cf344df9014234,2010-05-21T22:01:00.000Z,200,Arianespace,"ELA-3, Guiana Space Centre, French Guiana, France",Ariane 5 ECA | Astra 3B  & COMSATBw-2,StatusActive,Success,,,false,true,2010
+6927dddbd7cf344df9014235,2014-03-22T22:04:00.000Z,200,Arianespace,"ELA-3, Guiana Space Centre, French Guiana, France","Ariane 5 ECA | Astra 5B, Amazonas 4A",StatusActive,Success,,,false,true,2014
+6927dddbd7cf344df9014236,2018-10-20T01:45:00.000Z,200,Arianespace,"ELA-3, Guiana Space Centre, French Guiana, France",Ariane 5 ECA | BepiColombo,StatusActive,Success,,,false,true,2018
+6927dddbd7cf344df9014237,2014-12-06T20:40:00.000Z,200,Arianespace,"ELA-3, Guiana Space Centre, French Guiana, France","Ariane 5 ECA | DirecTV-14, GSAT-16",StatusActive,Success,,,false,true,2014
+6927dddbd7cf344df9014238,2015-05-27T21:16:00.000Z,200,Arianespace,"ELA-3, Guiana Space Centre, French Guiana, France","Ariane 5 ECA | DirecTV-15, Sky Mexico 1",StatusActive,Success,,,false,true,2015
+6927dddbd7cf344df9014239,2016-06-18T05:20:00.000Z,200,Arianespace,"ELA-3, Guiana Space Centre, French Guiana, France","Ariane 5 ECA | EchoStar 18, BRISat",StatusActive,Success,,,false,true,2016
+6927dddbd7cf344df901423a,2012-07-05T21:36:00.000Z,200,Arianespace,"ELA-3, Guiana Space Centre, French Guiana, France","Ariane 5 ECA | EchoStar XVII, MSG-3",StatusActive,Success,,,false,true,2012
+6927dddbd7cf344df901423b,2019-08-06T19:30:00.000Z,200,Arianespace,"ELA-3, Guiana Space Centre, French Guiana, France",Ariane 5 ECA | EDRS-C/HYLAS 3 & Intelsat 39,StatusActive,Success,,,false,true,2019
+6927dddbd7cf344df901423c,2012-11-10T21:05:00.000Z,200,Arianespace,"ELA-3, Guiana Space Centre, French Guiana, France","Ariane 5 ECA | Eutelsat 21B, Star One C3",StatusActive,Success,,,false,true,2012
+6927dddbd7cf344df901423d,2013-08-29T20:30:00.000Z,200,Arianespace,"ELA-3, Guiana Space Centre, French Guiana, France","Ariane 5 ECA | Eutelsat 25B/Es'hail 1, GSAT-7",StatusActive,Success,,,false,true,2013
+6927dddbd7cf344df901423e,2016-03-09T05:20:00.000Z,200,Arianespace,"ELA-3, Guiana Space Centre, French Guiana, France",Ariane 5 ECA | Eutelsat 65 West A,StatusActive,Success,,,false,true,2016
+6927dddbd7cf344df901423f,2019-06-20T21:43:00.000Z,200,Arianespace,"ELA-3, Guiana Space Centre, French Guiana, France",Ariane 5 ECA | Eutelsat 7C &  AT&T T-16,StatusActive,Success,,,false,true,2019
+6927dddbd7cf344df9014240,2015-08-20T20:34:00.000Z,200,Arianespace,"ELA-3, Guiana Space Centre, French Guiana, France","Ariane 5 ECA | Eutelsat 8 West B, Intelsat 34",StatusActive,Success,,,false,true,2015
+6927dddbd7cf344df9014241,2020-01-16T21:05:00.000Z,200,Arianespace,"ELA-3, Guiana Space Centre, French Guiana, France",Ariane 5 ECA | Eutelsat Konnect BB4A & GSAT-30,StatusActive,Success,,,false,true,2020
+6927dddbd7cf344df9014242,2010-10-28T23:51:00.000Z,200,Arianespace,"ELA-3, Guiana Space Centre, French Guiana, France","Ariane 5 ECA | Eutelsat W3B, BSAT-3B",StatusActive,Success,,,false,true,2010
+6927dddbd7cf344df9014243,2018-12-04T20:37:00.000Z,200,Arianespace,"ELA-3, Guiana Space Centre, French Guiana, France",Ariane 5 ECA | GSAT-11 & GEO-KOMPSAT 2A,StatusActive,Success,,,false,true,2018
+6927dddbd7cf344df9014244,2019-02-05T21:01:00.000Z,200,Arianespace,"ELA-3, Guiana Space Centre, French Guiana, France",Ariane 5 ECA | GSAT-31 & Hellas-Sat-4,StatusActive,Success,,,false,true,2019
+6927dddbd7cf344df9014245,2017-06-28T21:15:00.000Z,200,Arianespace,"ELA-3, Guiana Space Centre, French Guiana, France","Ariane 5 ECA | Hellas Sat 3-Inmarsat S EAN, GSAT-17",StatusActive,Success,,,false,true,2017
+6927dddbd7cf344df9014246,2009-05-14T13:12:00.000Z,200,Arianespace,"ELA-3, Guiana Space Centre, French Guiana, France",Ariane 5 ECA | Herschel Space Observatory & Planck,StatusActive,Success,,,false,true,2009
+6927dddbd7cf344df9014247,2018-09-25T22:38:00.000Z,200,Arianespace,"ELA-3, Guiana Space Centre, French Guiana, France",Ariane 5 ECA | Horizons-3e & Azerspace 2/Intelsat 38,StatusActive,Success,,,false,true,2018
+6927dddbd7cf344df9014248,2009-02-12T22:09:00.000Z,200,Arianespace,"ELA-3, Guiana Space Centre, French Guiana, France","Ariane 5 ECA | Hot Bird 10, NSS-9, Spirale-A & B",StatusActive,Success,,,false,true,2009
+6927dddbd7cf344df9014249,2008-12-20T22:35:00.000Z,200,Arianespace,"ELA-3, Guiana Space Centre, French Guiana, France",Ariane 5 ECA | Hot Bird 9 & Eutelsat W2M,StatusActive,Success,,,false,true,2008
+6927dddbd7cf344df901424a,2019-11-26T21:23:00.000Z,200,Arianespace,"ELA-3, Guiana Space Centre, French Guiana, France",Ariane 5 ECA | Inmarsat 5 F5 & TIBA-1,StatusActive,Success,,,false,true,2019
+6927dddbd7cf344df901424b,2010-11-26T18:39:00.000Z,200,Arianespace,"ELA-3, Guiana Space Centre, French Guiana, France","Ariane 5 ECA | Intelsat 17, HYLAS-1",StatusActive,Success,,,false,true,2010
+6927dddbd7cf344df901424c,2012-08-02T20:54:00.000Z,200,Arianespace,"ELA-3, Guiana Space Centre, French Guiana, France","Ariane 5 ECA | Intelsat 20, HYLAS 2",StatusActive,Success,,,false,true,2012
+6927dddbd7cf344df901424d,2016-01-27T23:20:00.000Z,200,Arianespace,"ELA-3, Guiana Space Centre, French Guiana, France",Ariane 5 ECA | Intelsat 29e,StatusActive,Success,,,false,true,2016
+6927dddbd7cf344df901424e,2014-10-16T21:43:00.000Z,200,Arianespace,"ELA-3, Guiana Space Centre, French Guiana, France","Ariane 5 ECA | Intelsat 30, ARSAT-1",StatusActive,Success,,,false,true,2014
+6927dddbd7cf344df901424f,2017-02-14T21:39:00.000Z,200,Arianespace,"ELA-3, Guiana Space Centre, French Guiana, France",Ariane 5 ECA | Intelsat 32e/SkyBrasil-1 & Telkom-3S,StatusActive,Success,,,false,true,2017
+6927dddbd7cf344df9014250,2016-08-24T22:16:00.000Z,200,Arianespace,"ELA-3, Guiana Space Centre, French Guiana, France","Ariane 5 ECA | Intelsat 33e, Intelsat 36",StatusActive,Success,,,false,true,2016
+6927dddbd7cf344df9014251,2017-09-29T21:56:00.000Z,200,Arianespace,"ELA-3, Guiana Space Centre, French Guiana, France","Ariane 5 ECA | Intelsat 37e, BSAT-4a",StatusActive,Success,,,false,true,2017
+6927dddbd7cf344df9014252,2009-08-21T22:09:00.000Z,200,Arianespace,"ELA-3, Guiana Space Centre, French Guiana, France",Ariane 5 ECA | JCSAT-12 & Optus D3,StatusActive,Success,,,false,true,2009
+6927dddbd7cf344df9014253,2012-05-15T22:13:00.000Z,200,Arianespace,"ELA-3, Guiana Space Centre, French Guiana, France","Ariane 5 ECA | JCSAT-13, Vinasat-2",StatusActive,Success,,,false,true,2012
+6927dddbd7cf344df9014254,2020-02-18T22:18:00.000Z,200,Arianespace,"ELA-3, Guiana Space Centre, French Guiana, France",Ariane 5 ECA | JCSAT-17 & GEO-KOMPSAT 2B,StatusActive,Success,,,false,true,2020
+6927dddbd7cf344df9014255,2010-12-29T21:27:00.000Z,200,Arianespace,"ELA-3, Guiana Space Centre, French Guiana, France","Ariane 5 ECA | Koreasat 6, Hispasat-1E",StatusActive,Success,,,false,true,2010
+6927dddbd7cf344df9014256,2017-05-04T21:50:00.000Z,200,Arianespace,"ELA-3, Guiana Space Centre, French Guiana, France","Ariane 5 ECA | Koreasat 7, SGDC-1",StatusActive,Success,,,false,true,2017
+6927dddbd7cf344df9014257,2014-09-11T22:05:00.000Z,200,Arianespace,"ELA-3, Guiana Space Centre, French Guiana, France","Ariane 5 ECA | MEASAT 3b, Optus 10",StatusActive,Success,,,false,true,2014
+6927dddbd7cf344df9014258,2015-09-30T20:30:00.000Z,200,Arianespace,"ELA-3, Guiana Space Centre, French Guiana, France","Ariane 5 ECA | NBN Co 1A, ARSAT-2",StatusActive,Success,,,false,true,2015
+6927dddbd7cf344df9014259,2010-08-04T20:45:00.000Z,200,Arianespace,"ELA-3, Guiana Space Centre, French Guiana, France","Ariane 5 ECA | Nilesat-201, Rascom-QAF 1R",StatusActive,Success,,,false,true,2010
+6927dddbd7cf344df901425a,2009-10-29T20:00:00.000Z,200,Arianespace,"ELA-3, Guiana Space Centre, French Guiana, France",Ariane 5 ECA | NSS-12 & Thor-6,StatusActive,Success,,,false,true,2009
+6927dddbd7cf344df901425b,2008-07-07T21:47:00.000Z,200,Arianespace,"ELA-3, Guiana Space Centre, French Guiana, France",Ariane 5 ECA | ProtoStar-1 & Badr-6,StatusActive,Success,,,false,true,2008
+6927dddbd7cf344df901425c,2016-10-05T20:30:00.000Z,200,Arianespace,"ELA-3, Guiana Space Centre, French Guiana, France","Ariane 5 ECA | Sky Muster II, GSAT-18",StatusActive,Success,,,false,true,2016
+6927dddbd7cf344df901425d,2007-03-11T22:03:00.000Z,200,Arianespace,"ELA-3, Guiana Space Centre, French Guiana, France",Ariane 5 ECA | Skynet 5A & INSAT-4B,StatusActive,Success,,,false,true,2007
+6927dddbd7cf344df901425e,2007-11-14T22:03:00.000Z,200,Arianespace,"ELA-3, Guiana Space Centre, French Guiana, France",Ariane 5 ECA | Skynet 5B & Star One C1,StatusActive,Success,,,false,true,2007
+6927dddbd7cf344df901425f,2008-06-12T22:05:00.000Z,200,Arianespace,"ELA-3, Guiana Space Centre, French Guiana, France",Ariane 5 ECA | Skynet 5C & Turksat 3A,StatusActive,Success,,,false,true,2008
+6927dddbd7cf344df9014260,2012-12-19T21:49:00.000Z,200,Arianespace,"ELA-3, Guiana Space Centre, French Guiana, France","Ariane 5 ECA | Skynet 5D, Mexsat-3",StatusActive,Success,,,false,true,2012
+6927dddbd7cf344df9014261,2007-08-14T23:44:00.000Z,200,Arianespace,"ELA-3, Guiana Space Centre, French Guiana, France",Ariane 5 ECA | Spaceway-3 & BSat-3A,StatusActive,Success,,,false,true,2007
+6927dddbd7cf344df9014262,2011-05-20T20:38:00.000Z,200,Arianespace,"ELA-3, Guiana Space Centre, French Guiana, France","Ariane 5 ECA | ST-2, GSAT-8",StatusActive,Success,,,false,true,2011
+6927dddbd7cf344df9014263,2008-04-18T22:17:00.000Z,200,Arianespace,"ELA-3, Guiana Space Centre, French Guiana, France",Ariane 5 ECA | Star One C2 & Vinasat-1,StatusActive,Success,,,false,true,2008
+6927dddbd7cf344df9014264,2015-07-15T21:42:00.000Z,200,Arianespace,"ELA-3, Guiana Space Centre, French Guiana, France","Ariane 5 ECA | Star One C4, MSG-4",StatusActive,Success,,,false,true,2015
+6927dddbd7cf344df9014265,2016-12-21T20:30:00.000Z,200,Arianespace,"ELA-3, Guiana Space Centre, French Guiana, France","Ariane 5 ECA | Star One D1, JCSAT-15",StatusActive,Success,,,false,true,2016
+6927dddbd7cf344df9014266,2008-08-14T20:44:00.000Z,200,Arianespace,"ELA-3, Guiana Space Centre, French Guiana, France",Ariane 5 ECA | Superbird-7 & AMC-21,StatusActive,Success,,,false,true,2008
+6927dddbd7cf344df9014267,2018-04-05T21:34:00.000Z,200,Arianespace,"ELA-3, Guiana Space Centre, French Guiana, France",Ariane 5 ECA | Superbird-B3/DSN-1 & HYLAS-4,StatusActive,Success,,,false,true,2018
+6927dddbd7cf344df9014268,2009-07-01T19:52:00.000Z,200,Arianespace,"ELA-3, Guiana Space Centre, French Guiana, France",Ariane 5 ECA | TerreStar-1,StatusActive,Success,,,false,true,2009
+6927dddbd7cf344df9014269,2015-04-26T20:00:00.000Z,200,Arianespace,"ELA-3, Guiana Space Centre, French Guiana, France","Ariane 5 ECA | Thor 7, SICRAL-2",StatusActive,Success,,,false,true,2015
+6927dddbd7cf344df901426a,2017-06-01T23:45:00.000Z,200,Arianespace,"ELA-3, Guiana Space Centre, French Guiana, France","Ariane 5 ECA | ViaSat 2, Eutelsat 172B",StatusActive,Success,,,false,true,2017
+6927dddbd7cf344df901426b,2011-04-22T21:37:00.000Z,200,Arianespace,"ELA-3, Guiana Space Centre, French Guiana, France","Ariane 5 ECA | Yahsat 1A, Intelsat 28 (New Dawn)",StatusActive,Success,,,false,true,2011
+6927dddbd7cf344df901426c,2014-09-17T00:10:00.000Z,109,ULA,"SLC-41, Cape Canaveral AFS, Florida, USA",Atlas V 401 | CLIO,StatusActive,Success,,,false,true,2014
+6927dddbd7cf344df901426d,2015-12-06T21:44:00.000Z,109,ULA,"SLC-41, Cape Canaveral AFS, Florida, USA",Atlas V 401 | CRS OA-4,StatusActive,Success,,,false,true,2015
+6927dddbd7cf344df901426e,2016-03-23T03:05:00.000Z,109,ULA,"SLC-41, Cape Canaveral AFS, Florida, USA",Atlas V 401 | CRS OA-6,StatusActive,Success,,,false,true,2016
+6927dddbd7cf344df901426f,2017-04-18T15:11:00.000Z,109,ULA,"SLC-41, Cape Canaveral AFS, Florida, USA",Atlas V 401 | CRS OA-7,StatusActive,Success,,,false,true,2017
+6927dddbd7cf344df9014270,2014-04-03T14:46:00.000Z,109,ULA,"SLC-3E, Vandenberg AFB, California, USA",Atlas V 401 | DMSP-5D3 F19,StatusActive,Success,,,false,true,2014
+6927dddbd7cf344df9014271,2009-10-18T16:12:00.000Z,109,ULA,"SLC-3E, Vandenberg AFB, California, USA",Atlas V 401 | DMSP-5D3-F18,StatusActive,Success,,,false,true,2009
+6927dddbd7cf344df9014272,2015-07-15T15:36:00.000Z,109,ULA,"SLC-41, Cape Canaveral AFS, Florida, USA",Atlas V 401 | GPS IIF-10,StatusActive,Success,,,false,true,2015
+6927dddbd7cf344df9014273,2015-10-31T16:13:00.000Z,109,ULA,"SLC-41, Cape Canaveral AFS, Florida, USA",Atlas V 401 | GPS IIF-11,StatusActive,Success,,,false,true,2015
+6927dddbd7cf344df9014274,2016-02-05T13:38:00.000Z,109,ULA,"SLC-41, Cape Canaveral AFS, Florida, USA",Atlas V 401 | GPS IIF-12,StatusActive,Success,,,false,true,2016
+6927dddbd7cf344df9014275,2013-05-15T21:38:00.000Z,109,ULA,"SLC-41, Cape Canaveral AFS, Florida, USA",Atlas V 401 | GPS IIF-4,StatusActive,Success,,,false,true,2013
+6927dddbd7cf344df9014276,2014-08-02T03:23:00.000Z,109,ULA,"SLC-41, Cape Canaveral AFS, Florida, USA",Atlas V 401 | GPS IIF-7,StatusActive,Success,,,false,true,2014
+6927dddbd7cf344df9014277,2014-10-29T17:21:00.000Z,109,ULA,"SLC-41, Cape Canaveral AFS, Florida, USA",Atlas V 401 | GPS IIF-8,StatusActive,Success,,,false,true,2014
+6927dddbd7cf344df9014278,2018-05-05T11:05:00.000Z,109,ULA,"SLC-3E, Vandenberg AFB, California, USA",Atlas V 401 | InSight,StatusActive,Success,,,false,true,2018
+6927dddbd7cf344df9014279,2013-02-11T18:02:00.000Z,109,ULA,"SLC-3E, Vandenberg AFB, California, USA",Atlas V 401 | Landsat 8,StatusActive,Success,,,false,true,2013
+6927dddbd7cf344df901427a,2013-11-18T18:28:00.000Z,109,ULA,"SLC-41, Cape Canaveral AFS, Florida, USA",Atlas V 401 | MAVEN,StatusActive,Success,,,false,true,2013
+6927dddbd7cf344df901427b,2007-12-10T22:05:00.000Z,109,ULA,"SLC-41, Cape Canaveral AFS, Florida, USA",Atlas V 401 | NROL-24,StatusActive,Success,,,false,true,2007
+6927dddbd7cf344df901427c,2014-05-22T13:09:00.000Z,109,ULA,"SLC-41, Cape Canaveral AFS, Florida, USA",Atlas V 401 | NROL-33,StatusActive,Success,,,false,true,2014
+6927dddbd7cf344df901427d,2012-09-13T21:39:00.000Z,109,ULA,"SLC-3E, Vandenberg AFB, California, USA",Atlas V 401 | NROL-36,StatusActive,Success,,,false,true,2012
+6927dddbd7cf344df901427e,2012-06-20T12:28:00.000Z,109,ULA,"SLC-41, Cape Canaveral AFS, Florida, USA",Atlas V 401 | NROL-38,StatusActive,Success,,,false,true,2012
+6927dddbd7cf344df901427f,2015-10-08T12:49:00.000Z,109,ULA,"SLC-3E, Vandenberg AFB, California, USA",Atlas V 401 | NROL-55,StatusActive,Success,,,false,true,2015
+6927dddbd7cf344df9014280,2017-03-01T17:49:00.000Z,109,ULA,"SLC-3E, Vandenberg AFB, California, USA",Atlas V 401 | NROL-79,StatusActive,Success,,,false,true,2017
+6927dddbd7cf344df9014281,2009-09-08T21:35:00.000Z,109,ULA,"SLC-41, Cape Canaveral AFS, Florida, USA",Atlas V 401 | PAN,StatusActive,Success,,,false,true,2009
+6927dddbd7cf344df9014282,2011-05-07T18:10:00.000Z,109,ULA,"SLC-41, Cape Canaveral AFS, Florida, USA",Atlas V 401 | SBIRS GEO-1,StatusActive,Success,,,false,true,2011
+6927dddbd7cf344df9014283,2013-03-19T21:21:00.000Z,109,ULA,"SLC-41, Cape Canaveral AFS, Florida, USA",Atlas V 401 | SBIRS GEO-2,StatusActive,Success,,,false,true,2013
+6927dddbd7cf344df9014284,2017-01-21T00:42:00.000Z,109,ULA,"SLC-41, Cape Canaveral AFS, Florida, USA",Atlas V 401 | SBIRS GEO-3,StatusActive,Success,,,false,true,2017
+6927dddbd7cf344df9014285,2010-02-11T15:23:00.000Z,109,ULA,"SLC-41, Cape Canaveral AFS, Florida, USA",Atlas V 401 | SDO,StatusActive,Success,,,false,true,2010
+6927dddbd7cf344df9014286,2007-03-09T03:10:00.000Z,109,ULA,"SLC-41, Cape Canaveral AFS, Florida, USA","Atlas V 401 | STP-1, FalconSat-3",StatusActive,Success,,,false,true,2007
+6927dddbd7cf344df9014287,2013-01-31T01:48:00.000Z,109,ULA,"SLC-41, Cape Canaveral AFS, Florida, USA",Atlas V 401 | TDRS-K,StatusActive,Success,,,false,true,2013
+6927dddbd7cf344df9014288,2014-01-24T02:33:00.000Z,109,ULA,"SLC-41, Cape Canaveral AFS, Florida, USA",Atlas V 401 | TDRS-L,StatusActive,Success,,,false,true,2014
+6927dddbd7cf344df9014289,2017-08-18T12:29:00.000Z,109,ULA,"SLC-41, Cape Canaveral AFS, Florida, USA",Atlas V 401 | TDRS-M (TDRS-13),StatusActive,Success,,,false,true,2017
+6927dddbd7cf344df901428a,2012-08-30T08:05:00.000Z,109,ULA,"SLC-41, Cape Canaveral AFS, Florida, USA",Atlas V 401 | Van Allen Probes (RBSP),StatusActive,Success,,,false,true,2012
+6927dddbd7cf344df901428b,2014-08-13T18:30:00.000Z,109,ULA,"SLC-3E, Vandenberg AFB, California, USA",Atlas V 401 | WorldView 3,StatusActive,Success,,,false,true,2014
+6927dddbd7cf344df901428c,2016-11-11T18:30:00.000Z,109,ULA,"SLC-3E, Vandenberg AFB, California, USA",Atlas V 401 | WorldView-4,StatusActive,Success,,,false,true,2016
+6927dddbd7cf344df901428d,2008-03-13T10:02:00.000Z,115,ULA,"SLC-3E, Vandenberg AFB, California, USA",Atlas V 411 | NROL-28,StatusActive,Success,,,false,true,2008
+6927dddbd7cf344df901428e,2011-04-15T04:24:00.000Z,115,ULA,"SLC-3E, Vandenberg AFB, California, USA",Atlas V 411 | NROL-34,StatusActive,Success,,,false,true,2011
+6927dddbd7cf344df901428f,2016-09-08T23:05:00.000Z,115,ULA,"SLC-41, Cape Canaveral AFS, Florida, USA",Atlas V 411 | OSIRIS-REx,StatusActive,Success,,,false,true,2016
+6927dddbd7cf344df9014290,2018-01-20T00:48:00.000Z,115,ULA,"SLC-41, Cape Canaveral AFS, Florida, USA",Atlas V 411 | SBIRS GEO-4,StatusActive,Success,,,false,true,2018
+6927dddbd7cf344df9014291,2020-02-10T04:03:00.000Z,115,ULA,"SLC-41, Cape Canaveral AFS, Florida, USA",Atlas V 411 | Solar Orbiter,StatusActive,Success,,,false,true,2020
+6927dddbd7cf344df9014292,2008-04-14T20:12:00.000Z,123,ULA,"SLC-41, Cape Canaveral AFS, Florida, USA",Atlas V 421 | ICO G1,StatusActive,Success,,,false,true,2008
+6927dddbd7cf344df9014293,2009-06-18T17:32:00.000Z,123,ULA,"SLC-41, Cape Canaveral AFS, Florida, USA",Atlas V 421 | LRO/LCROSS,StatusActive,Success,,,false,true,2009
+6927dddbd7cf344df9014294,2015-03-13T02:44:00.000Z,123,ULA,"SLC-41, Cape Canaveral AFS, Florida, USA",Atlas V 421 | MMS,StatusActive,Success,,,false,true,2015
+6927dddbd7cf344df9014295,2015-10-02T10:28:00.000Z,123,ULA,"SLC-41, Cape Canaveral AFS, Florida, USA",Atlas V 421 | Morelos-3,StatusActive,Success,,,false,true,2015
+6927dddbd7cf344df9014296,2017-10-15T07:28:00.000Z,123,ULA,"SLC-41, Cape Canaveral AFS, Florida, USA",Atlas V 421 | NROL-52,StatusActive,Success,,,false,true,2017
+6927dddbd7cf344df9014297,2016-07-28T12:37:00.000Z,123,ULA,"SLC-41, Cape Canaveral AFS, Florida, USA",Atlas V 421 | NROL-61,StatusActive,Success,,,false,true,2016
+6927dddbd7cf344df9014298,2009-04-04T00:31:00.000Z,123,ULA,"SLC-41, Cape Canaveral AFS, Florida, USA",Atlas V 421 | WGS-2,StatusActive,Success,,,false,true,2009
+6927dddbd7cf344df9014299,2007-10-11T00:22:00.000Z,123,ULA,"SLC-41, Cape Canaveral AFS, Florida, USA",Atlas V 421 | WSG-1,StatusActive,Success,,,false,true,2007
+6927dddbd7cf344df901429a,2016-12-18T19:13:00.000Z,130,ULA,"SLC-41, Cape Canaveral AFS, Florida, USA",Atlas V 431 | EchoStar 19,StatusActive,Success,,,false,true,2016
+6927dddbd7cf344df901429b,2009-11-23T06:55:00.000Z,130,ULA,"SLC-41, Cape Canaveral AFS, Florida, USA",Atlas V 431 | Intersat 14,StatusActive,Success,,,false,true,2009
+6927dddbd7cf344df901429c,2013-12-06T07:14:00.000Z,120,ULA,"SLC-3E, Vandenberg AFB, California, USA",Atlas V 501 | NROL-39,StatusActive,Success,,,false,true,2013
+6927dddbd7cf344df901429d,2010-09-21T04:03:00.000Z,120,ULA,"SLC-3E, Vandenberg AFB, California, USA",Atlas V 501 | NROL-41,StatusActive,Success,,,false,true,2010
+6927dddbd7cf344df901429e,2010-04-22T23:52:00.000Z,120,ULA,"SLC-41, Cape Canaveral AFS, Florida, USA",Atlas V 501 | OTV-1,StatusActive,Success,,,false,true,2010
+6927dddbd7cf344df901429f,2011-03-05T22:46:00.000Z,120,ULA,"SLC-41, Cape Canaveral AFS, Florida, USA",Atlas V 501 | OTV-2,StatusActive,Success,,,false,true,2011
+6927dddbd7cf344df90142a0,2012-12-11T18:03:00.000Z,120,ULA,"SLC-41, Cape Canaveral AFS, Florida, USA",Atlas V 501 | OTV-3,StatusActive,Success,,,false,true,2012
+6927dddbd7cf344df90142a1,2015-05-20T15:05:00.000Z,120,ULA,"SLC-41, Cape Canaveral AFS, Florida, USA",Atlas V 501 | OTV-4,StatusActive,Success,,,false,true,2015
+6927dddbd7cf344df90142a2,2020-05-17T13:14:00.000Z,120,ULA,"SLC-41, Cape Canaveral AFS, Florida, USA",Atlas V 501 | OTV-6 (USSF-7),StatusActive,Success,,,false,true,2020
+6927dddbd7cf344df90142a3,2010-08-14T11:07:00.000Z,140,ULA,"SLC-41, Cape Canaveral AFS, Florida, USA",Atlas V 531 | AEHF-1,StatusActive,Success,,,false,true,2010
+6927dddbd7cf344df90142a4,2012-05-04T18:42:00.000Z,140,ULA,"SLC-41, Cape Canaveral AFS, Florida, USA",Atlas V 531 | AEHF-2,StatusActive,Success,,,false,true,2012
+6927dddbd7cf344df90142a5,2013-09-18T08:10:00.000Z,140,ULA,"SLC-41, Cape Canaveral AFS, Florida, USA",Atlas V 531 | AEHF-3,StatusActive,Success,,,false,true,2013
+6927dddbd7cf344df90142a6,2016-11-19T23:42:00.000Z,145,ULA,"SLC-41, Cape Canaveral AFS, Florida, USA",Atlas V 541 | GOES-R (GOES-16),StatusActive,Success,,,false,true,2016
+6927dddbd7cf344df90142a7,2018-03-01T22:02:00.000Z,145,ULA,"SLC-41, Cape Canaveral AFS, Florida, USA",Atlas V 541 | GOES-S (GOES-17),StatusActive,Success,,,false,true,2018
+6927dddbd7cf344df90142a8,2011-11-26T15:02:00.000Z,145,ULA,"SLC-41, Cape Canaveral AFS, Florida, USA",Atlas V 541 | Mars Science Laboratory,StatusActive,Success,,,false,true,2011
+6927dddbd7cf344df90142a9,2014-12-13T03:19:00.000Z,145,ULA,"SLC-3E, Vandenberg AFB, California, USA",Atlas V 541 | NROL-35,StatusActive,Success,,,false,true,2014
+6927dddbd7cf344df90142aa,2017-09-24T05:49:00.000Z,145,ULA,"SLC-3E, Vandenberg AFB, California, USA",Atlas V 541 | NROL-42,StatusActive,Success,,,false,true,2017
+6927dddbd7cf344df90142ab,2014-04-10T17:45:00.000Z,145,ULA,"SLC-41, Cape Canaveral AFS, Florida, USA",Atlas V 541 | NROL-67,StatusActive,Success,,,false,true,2014
+6927dddbd7cf344df90142ac,2020-07-30T11:50:00.000Z,145,ULA,"SLC-41, Cape Canaveral AFS, Florida, USA",Atlas V 541 | Perseverance,StatusActive,Success,,,false,true,2020
+6927dddbd7cf344df90142ad,2019-08-08T10:13:00.000Z,153,ULA,"SLC-41, Cape Canaveral AFS, Florida, USA",Atlas V 551 | AEHF 5,StatusActive,Success,,,false,true,2019
+6927dddbd7cf344df90142ae,2020-03-26T20:18:00.000Z,153,ULA,"SLC-41, Cape Canaveral AFS, Florida, USA",Atlas V 551 | AEHF 6,StatusActive,Success,,,false,true,2020
+6927dddbd7cf344df90142af,2018-10-17T04:15:00.000Z,153,ULA,"SLC-41, Cape Canaveral AFS, Florida, USA",Atlas V 551 | AEHF-4,StatusActive,Success,,,false,true,2018
+6927dddbd7cf344df90142b0,2018-04-14T23:13:00.000Z,153,ULA,"SLC-41, Cape Canaveral AFS, Florida, USA",Atlas V 551 | AFSPC-11,StatusActive,Success,,,false,true,2018
+6927dddbd7cf344df90142b1,2011-08-05T16:25:00.000Z,153,ULA,"SLC-41, Cape Canaveral AFS, Florida, USA",Atlas V 551 | Juno,StatusActive,Success,,,false,true,2011
+6927dddbd7cf344df90142b2,2012-02-24T22:15:00.000Z,153,ULA,"SLC-41, Cape Canaveral AFS, Florida, USA",Atlas V 551 | MUOS-1,StatusActive,Success,,,false,true,2012
+6927dddbd7cf344df90142b3,2013-07-19T13:00:00.000Z,153,ULA,"SLC-41, Cape Canaveral AFS, Florida, USA",Atlas V 551 | MUOS-2,StatusActive,Success,,,false,true,2013
+6927dddbd7cf344df90142b4,2015-01-21T01:04:00.000Z,153,ULA,"SLC-41, Cape Canaveral AFS, Florida, USA",Atlas V 551 | MUOS-3,StatusActive,Success,,,false,true,2015
+6927dddbd7cf344df90142b5,2015-09-02T10:18:00.000Z,153,ULA,"SLC-41, Cape Canaveral AFS, Florida, USA",Atlas V 551 | MUOS-4,StatusActive,Success,,,false,true,2015
+6927dddbd7cf344df90142b6,2016-06-24T14:30:00.000Z,153,ULA,"SLC-41, Cape Canaveral AFS, Florida, USA",Atlas V 551 | MUOS-5,StatusActive,Success,,,false,true,2016
+6927dddbd7cf344df90142b7,2007-11-11T01:50:00.000Z,350,ULA,"SLC-37B, Cape Canaveral AFS, Florida, USA",Delta IV Heavy | DSP-23,StatusActive,Success,,,false,true,2007
+6927dddbd7cf344df90142b8,2014-12-05T12:05:00.000Z,350,ULA,"SLC-37B, Cape Canaveral AFS, Florida, USA",Delta IV Heavy | EFT-1,StatusActive,Success,,,false,true,2014
+6927dddbd7cf344df90142b9,2012-06-29T13:15:00.000Z,350,ULA,"SLC-37B, Cape Canaveral AFS, Florida, USA",Delta IV Heavy | NROL-15,StatusActive,Success,,,false,true,2012
+6927dddbd7cf344df90142ba,2009-01-18T02:47:00.000Z,350,ULA,"SLC-37B, Cape Canaveral AFS, Florida, USA",Delta IV Heavy | NROL-26,StatusActive,Success,,,false,true,2009
+6927dddbd7cf344df90142bb,2010-11-21T22:58:00.000Z,350,ULA,"SLC-37B, Cape Canaveral AFS, Florida, USA",Delta IV Heavy | NROL-32,StatusActive,Success,,,false,true,2010
+6927dddbd7cf344df90142bc,2016-06-11T17:51:00.000Z,350,ULA,"SLC-37B, Cape Canaveral AFS, Florida, USA",Delta IV Heavy | NROL-37,StatusActive,Success,,,false,true,2016
+6927dddbd7cf344df90142bd,2011-01-20T21:10:00.000Z,350,ULA,"SLC-6, Vandenberg AFB, California, USA",Delta IV Heavy | NROL-49,StatusActive,Success,,,false,true,2011
+6927dddbd7cf344df90142be,2013-08-28T18:03:00.000Z,350,ULA,"SLC-6, Vandenberg AFB, California, USA",Delta IV Heavy | NROL-65,StatusActive,Success,,,false,true,2013
+6927dddbd7cf344df90142bf,2019-01-19T19:10:00.000Z,350,ULA,"SLC-6, Vandenberg AFB, California, USA",Delta IV Heavy | NROL-71,StatusActive,Success,,,false,true,2019
+6927dddbd7cf344df90142c0,2018-08-12T07:31:00.000Z,350,ULA,"SLC-37B, Cape Canaveral AFS, Florida, USA",Delta IV Heavy | Parker Solar Probe,StatusActive,Success,,,false,true,2018
+6927dddbd7cf344df90142c1,2014-07-28T23:28:00.000Z,164,ULA,"SLC-37B, Cape Canaveral AFS, Florida, USA","Delta IV Medium+ (4,2) | AFSPC-4",StatusRetired,Success,,,false,true,2014
+6927dddbd7cf344df90142c2,2016-08-19T04:52:00.000Z,164,ULA,"SLC-37B, Cape Canaveral AFS, Florida, USA","Delta IV Medium+ (4,2) | AFSPC-6",StatusRetired,Success,,,false,true,2016
+6927dddbd7cf344df90142c3,2010-03-04T23:57:00.000Z,164,ULA,"SLC-37B, Cape Canaveral AFS, Florida, USA","Delta IV Medium+ (4,2) | GOES 15",StatusRetired,Success,,,false,true,2010
+6927dddbd7cf344df90142c4,2009-06-27T22:51:00.000Z,164,ULA,"SLC-37B, Cape Canaveral AFS, Florida, USA","Delta IV Medium+ (4,2) | GOES-O",StatusRetired,Success,,,false,true,2009
+6927dddbd7cf344df90142c5,2010-05-28T03:00:00.000Z,164,ULA,"SLC-37B, Cape Canaveral AFS, Florida, USA","Delta IV Medium+ (4,2) | GPS IIF-1",StatusRetired,Success,,,false,true,2010
+6927dddbd7cf344df90142c6,2011-07-16T06:41:00.000Z,164,ULA,"SLC-37B, Cape Canaveral AFS, Florida, USA","Delta IV Medium+ (4,2) | GPS IIF-2",StatusRetired,Success,,,false,true,2011
+6927dddbd7cf344df90142c7,2012-10-04T12:10:00.000Z,164,ULA,"SLC-37B, Cape Canaveral AFS, Florida, USA","Delta IV Medium+ (4,2) | GPS IIF-3",StatusRetired,Success,,,false,true,2012
+6927dddbd7cf344df90142c8,2014-02-21T01:59:00.000Z,164,ULA,"SLC-37B, Cape Canaveral AFS, Florida, USA","Delta IV Medium+ (4,2) | GPS IIF-5",StatusRetired,Success,,,false,true,2014
+6927dddbd7cf344df90142c9,2014-05-17T00:03:00.000Z,164,ULA,"SLC-37B, Cape Canaveral AFS, Florida, USA","Delta IV Medium+ (4,2) | GPS IIF-6",StatusRetired,Success,,,false,true,2014
+6927dddbd7cf344df90142ca,2015-03-25T18:36:00.000Z,164,ULA,"SLC-37B, Cape Canaveral AFS, Florida, USA","Delta IV Medium+ (4,2) | GPS IIF-9",StatusRetired,Success,,,false,true,2015
+6927dddbd7cf344df90142cb,2019-08-22T13:06:00.000Z,164,ULA,"SLC-37B, Cape Canaveral AFS, Florida, USA","Delta IV Medium+ (4,2) | GPS III SV02",StatusRetired,Success,,,false,true,2019
+6927dddbd7cf344df90142cc,2011-03-11T22:38:00.000Z,164,ULA,"SLC-37B, Cape Canaveral AFS, Florida, USA","Delta IV Medium+ (4,2) | NROL-27",StatusRetired,Success,,,false,true,2011
+6927dddbd7cf344df90142cd,2010-04-08T13:57:00.000Z,29,Kosmotras,"Site 109/95, Baikonur Cosmodrome, Kazakhstan",Dnepr | CryoSat-2,StatusRetired,Success,,,false,true,2010
+6927dddbd7cf344df90142ce,2014-06-19T19:11:00.000Z,29,Kosmotras,"Site 370/13, Yasny Cosmodrome, Russia",Dnepr | Deimos 2,StatusRetired,Success,,,false,true,2014
+6927dddbd7cf344df90142cf,2009-07-29T18:46:00.000Z,29,Kosmotras,"Site 109/95, Baikonur Cosmodrome, Kazakhstan",Dnepr | DubaiSat 1 & Others,StatusRetired,Success,,,false,true,2009
+6927dddbd7cf344df90142d0,2013-11-21T07:10:00.000Z,29,Kosmotras,"Site 370/13, Yasny Cosmodrome, Russia",Dnepr | DubaiSat 2 & Others,StatusRetired,Success,,,false,true,2013
+6927dddbd7cf344df90142d1,2007-04-17T06:46:00.000Z,29,Kosmotras,"Site 109/95, Baikonur Cosmodrome, Kazakhstan",Dnepr | EgyptSat 1 & Others,StatusRetired,Success,,,false,true,2007
+6927dddbd7cf344df90142d2,2007-06-28T15:02:00.000Z,29,Kosmotras,"Site 370/13, Yasny Cosmodrome, Russia",Dnepr | Genesis 2,StatusRetired,Success,,,false,true,2007
+6927dddbd7cf344df90142d3,2015-03-25T22:08:00.000Z,29,Kosmotras,"Site 370/13, Yasny Cosmodrome, Russia",Dnepr | KompSat-3A,StatusRetired,Success,,,false,true,2015
+6927dddbd7cf344df90142d4,2013-08-22T14:39:00.000Z,29,Kosmotras,"Site 370/13, Yasny Cosmodrome, Russia",Dnepr | KompSat-5,StatusRetired,Success,,,false,true,2013
+6927dddbd7cf344df90142d5,2010-06-15T14:42:00.000Z,29,Kosmotras,"Site 370/13, Yasny Cosmodrome, Russia",Dnepr | Picard & Others,StatusRetired,Success,,,false,true,2010
+6927dddbd7cf344df90142d6,2008-08-29T07:15:00.000Z,29,Kosmotras,"Site 109/95, Baikonur Cosmodrome, Kazakhstan",Dnepr | RapidEye 1 to 5,StatusRetired,Success,,,false,true,2008
+6927dddbd7cf344df90142d7,2014-11-06T07:35:00.000Z,29,Kosmotras,"Site 370/13, Yasny Cosmodrome, Russia",Dnepr | Sasuke & Others,StatusRetired,Success,,,false,true,2014
+6927dddbd7cf344df90142d8,2011-08-17T07:12:00.000Z,29,Kosmotras,"Site 370/13, Yasny Cosmodrome, Russia",Dnepr | Sich 2 & Others,StatusRetired,Success,,,false,true,2011
+6927dddbd7cf344df90142d9,2010-06-21T02:14:00.000Z,29,Kosmotras,"Site 109/95, Baikonur Cosmodrome, Kazakhstan",Dnepr | TanDEM-X,StatusRetired,Success,,,false,true,2010
+6927dddbd7cf344df90142da,2007-06-15T02:14:00.000Z,29,Kosmotras,"Site 109/95, Baikonur Cosmodrome, Kazakhstan",Dnepr | TerraSAR-X,StatusRetired,Success,,,false,true,2007
+6927dddbd7cf344df90142db,2008-10-01T06:37:00.000Z,29,Kosmotras,"Site 370/13, Yasny Cosmodrome, Russia",Dnepr | THEOS 1,StatusRetired,Success,,,false,true,2008
+6927dddbd7cf344df90142dc,2019-10-17T01:22:00.000Z,7.5,Rocket Lab,"Rocket Lab LC-1A, Māhia Peninsula, New Zealand",Electron/Curie | As The Crow Flies,StatusActive,Success,,,false,true,2019
+6927dddbd7cf344df90142dd,2020-01-31T02:56:00.000Z,7.5,Rocket Lab,"Rocket Lab LC-1A, Māhia Peninsula, New Zealand",Electron/Curie | Birds of a Feather / NROL-151,StatusActive,Success,,,false,true,2020
+6927dddbd7cf344df90142de,2020-06-13T05:12:00.000Z,7.5,Rocket Lab,"Rocket Lab LC-1A, Māhia Peninsula, New Zealand",Electron/Curie | Don't stop me now!,StatusActive,Success,,,false,true,2020
+6927dddbd7cf344df90142df,2018-11-11T03:50:00.000Z,7.5,Rocket Lab,"Rocket Lab LC-1A, Māhia Peninsula, New Zealand",Electron/Curie | It's Business Time,StatusActive,Success,,,false,true,2018
+6927dddbd7cf344df90142e0,2019-08-19T12:12:00.000Z,7.5,Rocket Lab,"Rocket Lab LC-1A, Māhia Peninsula, New Zealand","Electron/Curie | Look Ma, No Hands!",StatusActive,Success,,,false,true,2019
+6927dddbd7cf344df90142e1,2019-06-29T04:30:00.000Z,7.5,Rocket Lab,"Rocket Lab LC-1A, Māhia Peninsula, New Zealand",Electron/Curie | Make it Rain,StatusActive,Success,,,false,true,2019
+6927dddbd7cf344df90142e2,2019-12-06T08:18:00.000Z,7.5,Rocket Lab,"Rocket Lab LC-1A, Māhia Peninsula, New Zealand",Electron/Curie | Running Out Of Fingers,StatusActive,Success,,,false,true,2019
+6927dddbd7cf344df90142e3,2018-01-21T01:43:00.000Z,7.5,Rocket Lab,"Rocket Lab LC-1A, Māhia Peninsula, New Zealand",Electron/Curie | Still Testing,StatusActive,Success,,,false,true,2018
+6927dddbd7cf344df90142e4,2019-05-05T06:00:00.000Z,7.5,Rocket Lab,"Rocket Lab LC-1A, Māhia Peninsula, New Zealand",Electron/Curie | That's a Funny Looking Cactus,StatusActive,Success,,,false,true,2019
+6927dddbd7cf344df90142e5,2018-12-16T06:33:00.000Z,7.5,Rocket Lab,"Rocket Lab LC-1A, Māhia Peninsula, New Zealand",Electron/Curie | This one's for Pickering,StatusActive,Success,,,false,true,2018
+6927dddbd7cf344df90142e6,2019-03-28T23:27:00.000Z,7.5,Rocket Lab,"Rocket Lab LC-1A, Māhia Peninsula, New Zealand",Electron/Curie | Two Thumbs Up,StatusActive,Success,,,false,true,2019
+6927dddbd7cf344df90142e7,2018-01-17T21:06:00.000Z,39,JAXA,"Mu Pad, Uchinoura Space Center, Japan",Epsilon PBS | ASNARO 2,StatusActive,Success,,,false,true,2018
+6927dddbd7cf344df90142e8,2019-01-18T00:50:00.000Z,39,JAXA,"Mu Pad, Uchinoura Space Center, Japan",Epsilon PBS | Innovative Satellite Technology Demonstration-1,StatusActive,Success,,,false,true,2019
+6927dddbd7cf344df90142e9,2008-09-28T23:15:00.000Z,90,SpaceX,"Omelek Island, Ronald Reagan Ballistic Missile Defense Test Site, Marshall Islands, USA",Falcon 1 | RatSat,StatusRetired,Success,,,false,true,2008
+6927dddbd7cf344df90142ea,2009-07-14T03:35:00.000Z,90,SpaceX,"Omelek Island, Ronald Reagan Ballistic Missile Defense Test Site, Marshall Islands, USA",Falcon 1 | RazakSat,StatusRetired,Success,,,false,true,2009
+6927dddbd7cf344df90142eb,2016-06-15T14:29:00.000Z,62,SpaceX,"SLC-40, Cape Canaveral AFS, Florida, USA",Falcon 9 Block 3 | ABS-2A & Eutelsat 117 West B,StatusRetired,Success,,,false,true,2016
+6927dddbd7cf344df90142ec,2017-06-23T19:10:00.000Z,62,SpaceX,"LC-39A, Kennedy Space Center, Florida, USA",Falcon 9 Block 3 | BulgariaSat-1,StatusRetired,Success,,,false,true,2017
+6927dddbd7cf344df90142ed,2017-02-19T14:39:00.000Z,62,SpaceX,"LC-39A, Kennedy Space Center, Florida, USA",Falcon 9 Block 3 | CRS-10,StatusRetired,Success,,,false,true,2017
+6927dddbd7cf344df90142ee,2017-06-03T21:07:00.000Z,62,SpaceX,"LC-39A, Kennedy Space Center, Florida, USA",Falcon 9 Block 3 | CRS-11,StatusRetired,Success,,,false,true,2017
+6927dddbd7cf344df90142ef,2017-12-15T15:36:00.000Z,62,SpaceX,"SLC-40, Cape Canaveral AFS, Florida, USA",Falcon 9 Block 3 | CRS-13,StatusRetired,Success,,,false,true,2017
+6927dddbd7cf344df90142f0,2016-04-08T20:43:00.000Z,62,SpaceX,"SLC-40, Cape Canaveral AFS, Florida, USA",Falcon 9 Block 3 | CRS-8,StatusRetired,Success,,,false,true,2016
+6927dddbd7cf344df90142f1,2016-07-18T04:45:00.000Z,62,SpaceX,"SLC-40, Cape Canaveral AFS, Florida, USA",Falcon 9 Block 3 | CRS-9,StatusRetired,Success,,,false,true,2016
+6927dddbd7cf344df90142f2,2017-03-16T06:00:00.000Z,62,SpaceX,"LC-39A, Kennedy Space Center, Florida, USA",Falcon 9 Block 3 | Echostar 23,StatusRetired,Success,,,false,true,2017
+6927dddbd7cf344df90142f3,2017-08-24T18:51:00.000Z,62,SpaceX,"SLC-4E, Vandenberg AFB, California, USA",Falcon 9 Block 3 | Formosat-5,StatusRetired,Success,,,false,true,2017
+6927dddbd7cf344df90142f4,2018-01-31T21:25:00.000Z,62,SpaceX,"SLC-40, Cape Canaveral AFS, Florida, USA",Falcon 9 Block 3 | GovSat-1 / SES-16,StatusRetired,Success,,,false,true,2018
+6927dddbd7cf344df90142f5,2017-05-15T23:21:00.000Z,62,SpaceX,"LC-39A, Kennedy Space Center, Florida, USA",Falcon 9 Block 3 | Inmarsat-5 F4,StatusRetired,Success,,,false,true,2017
+6927dddbd7cf344df90142f6,2017-07-05T20:25:00.000Z,62,SpaceX,"LC-39A, Kennedy Space Center, Florida, USA",Falcon 9 Block 3 | Intelsat 35e,StatusRetired,Success,,,false,true,2017
+6927dddbd7cf344df90142f7,2017-01-14T17:54:00.000Z,62,SpaceX,"SLC-4E, Vandenberg AFB, California, USA",Falcon 9 Block 3 | Iridium-1,StatusRetired,Success,,,false,true,2017
+6927dddbd7cf344df90142f8,2017-06-25T20:25:00.000Z,62,SpaceX,"SLC-4E, Vandenberg AFB, California, USA",Falcon 9 Block 3 | Iridium-2,StatusRetired,Success,,,false,true,2017
+6927dddbd7cf344df90142f9,2017-12-23T01:27:00.000Z,62,SpaceX,"SLC-4E, Vandenberg AFB, California, USA",Falcon 9 Block 3 | Iridium-4,StatusRetired,Success,,,false,true,2017
+6927dddbd7cf344df90142fa,2016-05-06T05:21:00.000Z,62,SpaceX,"SLC-40, Cape Canaveral AFS, Florida, USA",Falcon 9 Block 3 | JCSAT-14,StatusRetired,Success,,,false,true,2016
+6927dddbd7cf344df90142fb,2016-08-14T05:26:00.000Z,62,SpaceX,"SLC-40, Cape Canaveral AFS, Florida, USA",Falcon 9 Block 3 | JCSAT-16,StatusRetired,Success,,,false,true,2016
+6927dddbd7cf344df90142fc,2017-05-01T11:15:00.000Z,62,SpaceX,"LC-39A, Kennedy Space Center, Florida, USA",Falcon 9 Block 3 | NROL-76,StatusRetired,Success,,,false,true,2017
+6927dddbd7cf344df90142fd,2015-12-22T01:29:00.000Z,62,SpaceX,"SLC-40, Cape Canaveral AFS, Florida, USA",Falcon 9 Block 3 | OG2 Mission 2,StatusRetired,Success,,,false,true,2015
+6927dddbd7cf344df90142fe,2018-02-22T14:17:00.000Z,62,SpaceX,"SLC-4E, Vandenberg AFB, California, USA","Falcon 9 Block 3 | PAZ & Tintin A, Tintin B",StatusRetired,Success,,,false,true,2018
+6927dddbd7cf344df90142ff,2017-03-30T22:27:00.000Z,62,SpaceX,"LC-39A, Kennedy Space Center, Florida, USA",Falcon 9 Block 3 | SES-10,StatusRetired,Success,,,false,true,2017
+6927dddbd7cf344df9014300,2017-10-11T22:53:00.000Z,62,SpaceX,"LC-39A, Kennedy Space Center, Florida, USA",Falcon 9 Block 3 | SES-11 / EchoStar 105,StatusRetired,Success,,,false,true,2017
+6927dddbd7cf344df9014301,2016-03-04T23:35:00.000Z,62,SpaceX,"SLC-40, Cape Canaveral AFS, Florida, USA",Falcon 9 Block 3 | SES-9,StatusRetired,Success,,,false,true,2016
+6927dddbd7cf344df9014302,2016-05-27T21:39:00.000Z,62,SpaceX,"SLC-40, Cape Canaveral AFS, Florida, USA",Falcon 9 Block 3 | Thaicom 8,StatusRetired,Success,,,false,true,2016
+6927dddbd7cf344df9014303,2017-08-14T16:31:00.000Z,62,SpaceX,"LC-39A, Kennedy Space Center, Florida, USA",Falcon 9 Block 4 | CRS-12,StatusRetired,Success,,,false,true,2017
+6927dddbd7cf344df9014304,2018-04-02T20:30:00.000Z,62,SpaceX,"SLC-40, Cape Canaveral AFS, Florida, USA",Falcon 9 Block 4 | CRS-14,StatusRetired,Success,,,false,true,2018
+6927dddbd7cf344df9014305,2018-06-29T09:42:00.000Z,62,SpaceX,"SLC-40, Cape Canaveral AFS, Florida, USA",Falcon 9 Block 4 | CRS-15,StatusRetired,Success,,,false,true,2018
+6927dddbd7cf344df9014306,2018-03-06T05:33:00.000Z,62,SpaceX,"SLC-40, Cape Canaveral AFS, Florida, USA",Falcon 9 Block 4 | Hispasat 30W-6,StatusRetired,Success,,,false,true,2018
+6927dddbd7cf344df9014307,2017-10-09T12:37:00.000Z,62,SpaceX,"SLC-4E, Vandenberg AFB, California, USA",Falcon 9 Block 4 | Iridium-3,StatusRetired,Success,,,false,true,2017
+6927dddbd7cf344df9014308,2018-03-30T14:14:00.000Z,62,SpaceX,"SLC-4E, Vandenberg AFB, California, USA",Falcon 9 Block 4 | Iridium-5,StatusRetired,Success,,,false,true,2018
+6927dddbd7cf344df9014309,2018-05-22T19:47:00.000Z,62,SpaceX,"SLC-4E, Vandenberg AFB, California, USA",Falcon 9 Block 4 | Iridium-6 & GRACE-FO,StatusRetired,Success,,,false,true,2018
+6927dddbd7cf344df901430a,2017-10-30T19:34:00.000Z,62,SpaceX,"LC-39A, Kennedy Space Center, Florida, USA",Falcon 9 Block 4 | Koreasat 5A,StatusRetired,Success,,,false,true,2017
+6927dddbd7cf344df901430b,2017-09-07T14:00:00.000Z,62,SpaceX,"LC-39A, Kennedy Space Center, Florida, USA",Falcon 9 Block 4 | OTV-5,StatusRetired,Success,,,false,true,2017
+6927dddbd7cf344df901430c,2018-06-04T04:29:00.000Z,62,SpaceX,"SLC-40, Cape Canaveral AFS, Florida, USA",Falcon 9 Block 4 | SES-12,StatusRetired,Success,,,false,true,2018
+6927dddbd7cf344df901430d,2018-04-18T22:51:00.000Z,62,SpaceX,"SLC-40, Cape Canaveral AFS, Florida, USA",Falcon 9 Block 4 | Transiting Exoplanet Survey Satellite (TESS),StatusRetired,Success,,,false,true,2018
+6927dddbd7cf344df901430e,2018-01-08T01:00:00.000Z,62,SpaceX,"SLC-40, Cape Canaveral AFS, Florida, USA",Falcon 9 Block 4 | Zuma,StatusRetired,Success,,,false,true,2018
+6927dddbd7cf344df901430f,2019-08-06T23:23:00.000Z,50,SpaceX,"SLC-40, Cape Canaveral AFS, Florida, USA",Falcon 9 Block 5 | AMOS-17,StatusActive,Success,,,false,true,2019
+6927dddbd7cf344df9014310,2020-07-20T21:30:00.000Z,50,SpaceX,"SLC-40, Cape Canaveral AFS, Florida, USA",Falcon 9 Block 5 | ANASIS-II,StatusActive,Success,,,false,true,2020
+6927dddbd7cf344df9014311,2018-05-11T20:14:00.000Z,50,SpaceX,"LC-39A, Kennedy Space Center, Florida, USA",Falcon 9 Block 5 | Bangabandhu-1,StatusActive,Success,,,false,true,2018
+6927dddbd7cf344df9014312,2020-01-19T15:30:00.000Z,50,SpaceX,"LC-39A, Kennedy Space Center, Florida, USA",Falcon 9 Block 5 | Crew Dragon Inflight Abort Test,StatusActive,Success,,,false,true,2020
+6927dddbd7cf344df9014313,2018-12-05T18:16:00.000Z,50,SpaceX,"SLC-40, Cape Canaveral AFS, Florida, USA",Falcon 9 Block 5 | CRS-16,StatusActive,Success,,,false,true,2018
+6927dddbd7cf344df9014314,2019-05-04T06:48:00.000Z,50,SpaceX,"SLC-40, Cape Canaveral AFS, Florida, USA",Falcon 9 Block 5 | CRS-17,StatusActive,Success,,,false,true,2019
+6927dddbd7cf344df9014315,2019-07-25T22:01:00.000Z,50,SpaceX,"SLC-40, Cape Canaveral AFS, Florida, USA",Falcon 9 Block 5 | CRS-18,StatusActive,Success,,,false,true,2019
+6927dddbd7cf344df9014316,2019-12-05T17:29:00.000Z,50,SpaceX,"SLC-40, Cape Canaveral AFS, Florida, USA",Falcon 9 Block 5 | CRS-19,StatusActive,Success,,,false,true,2019
+6927dddbd7cf344df9014317,2020-03-07T04:50:00.000Z,50,SpaceX,"SLC-40, Cape Canaveral AFS, Florida, USA",Falcon 9 Block 5 | CRS-20,StatusActive,Success,,,false,true,2020
+6927dddbd7cf344df9014318,2018-11-15T20:46:00.000Z,50,SpaceX,"LC-39A, Kennedy Space Center, Florida, USA",Falcon 9 Block 5 | Es'hail 2,StatusActive,Success,,,false,true,2018
+6927dddbd7cf344df9014319,2018-12-23T13:51:00.000Z,50,SpaceX,"SLC-40, Cape Canaveral AFS, Florida, USA",Falcon 9 Block 5 | GPS III SV01,StatusActive,Success,,,false,true,2018
+6927dddbd7cf344df901431a,2020-06-30T20:10:00.000Z,50,SpaceX,"SLC-40, Cape Canaveral AFS, Florida, USA",Falcon 9 Block 5 | GPS III SV03,StatusActive,Success,,,false,true,2020
+6927dddbd7cf344df901431b,2018-07-25T11:39:00.000Z,50,SpaceX,"SLC-4E, Vandenberg AFB, California, USA",Falcon 9 Block 5 | Iridium-7,StatusActive,Success,,,false,true,2018
+6927dddbd7cf344df901431c,2019-01-11T15:31:00.000Z,50,SpaceX,"SLC-4E, Vandenberg AFB, California, USA",Falcon 9 Block 5 | Iridium-8,StatusActive,Success,,,false,true,2019
+6927dddbd7cf344df901431d,2019-12-17T00:10:00.000Z,50,SpaceX,"SLC-40, Cape Canaveral AFS, Florida, USA",Falcon 9 Block 5 | JCSAT-18 / Kacific-1,StatusActive,Success,,,false,true,2019
+6927dddbd7cf344df901431e,2018-08-07T05:18:00.000Z,50,SpaceX,"SLC-40, Cape Canaveral AFS, Florida, USA",Falcon 9 Block 5 | Merah Putih (Telkom-4),StatusActive,Success,,,false,true,2018
+6927dddbd7cf344df901431f,2019-02-22T01:45:00.000Z,50,SpaceX,"SLC-40, Cape Canaveral AFS, Florida, USA",Falcon 9 Block 5 | Nusantara Satu & Beresheet,StatusActive,Success,,,false,true,2019
+6927dddbd7cf344df9014320,2019-06-12T14:17:00.000Z,50,SpaceX,"SLC-4E, Vandenberg AFB, California, USA",Falcon 9 Block 5 | RADARSAT Constellation,StatusActive,Success,,,false,true,2019
+6927dddbd7cf344df9014321,2018-10-08T02:21:00.000Z,50,SpaceX,"SLC-4E, Vandenberg AFB, California, USA",Falcon 9 Block 5 | SAOCOM 1A,StatusActive,Success,,,false,true,2018
+6927dddbd7cf344df9014322,2018-12-03T18:34:00.000Z,50,SpaceX,"SLC-4E, Vandenberg AFB, California, USA",Falcon 9 Block 5 | Spaceflight SSO-A,StatusActive,Success,,,false,true,2018
+6927dddbd7cf344df9014323,2019-03-02T07:49:00.000Z,50,SpaceX,"LC-39A, Kennedy Space Center, Florida, USA",Falcon 9 Block 5 | SpaceX Demo-1,StatusActive,Success,,,false,true,2019
+6927dddbd7cf344df9014324,2020-05-30T19:22:00.000Z,50,SpaceX,"LC-39A, Kennedy Space Center, Florida, USA",Falcon 9 Block 5 | SpaceX Demo-2,StatusActive,Success,,,false,true,2020
+6927dddbd7cf344df9014325,2019-05-24T02:30:00.000Z,50,SpaceX,"SLC-40, Cape Canaveral AFS, Florida, USA",Falcon 9 Block 5 | Starlink V0.9,StatusActive,Success,,,false,true,2019
+6927dddbd7cf344df9014326,2019-11-11T14:56:00.000Z,50,SpaceX,"SLC-40, Cape Canaveral AFS, Florida, USA",Falcon 9 Block 5 | Starlink V1 L1,StatusActive,Success,,,false,true,2019
+6927dddbd7cf344df9014327,2020-01-07T02:19:00.000Z,50,SpaceX,"SLC-40, Cape Canaveral AFS, Florida, USA",Falcon 9 Block 5 | Starlink V1 L2,StatusActive,Success,,,false,true,2020
+6927dddbd7cf344df9014328,2020-01-29T14:06:00.000Z,50,SpaceX,"SLC-40, Cape Canaveral AFS, Florida, USA",Falcon 9 Block 5 | Starlink V1 L3,StatusActive,Success,,,false,true,2020
+6927dddbd7cf344df9014329,2020-02-17T15:05:00.000Z,50,SpaceX,"SLC-40, Cape Canaveral AFS, Florida, USA",Falcon 9 Block 5 | Starlink V1 L4,StatusActive,Success,,,false,true,2020
+6927dddbd7cf344df901432a,2020-03-18T12:16:00.000Z,50,SpaceX,"LC-39A, Kennedy Space Center, Florida, USA",Falcon 9 Block 5 | Starlink V1 L5,StatusActive,Success,,,false,true,2020
+6927dddbd7cf344df901432b,2020-04-22T19:30:00.000Z,50,SpaceX,"LC-39A, Kennedy Space Center, Florida, USA",Falcon 9 Block 5 | Starlink V1 L6,StatusActive,Success,,,false,true,2020
+6927dddbd7cf344df901432c,2020-06-04T01:25:00.000Z,50,SpaceX,"SLC-40, Cape Canaveral AFS, Florida, USA",Falcon 9 Block 5 | Starlink V1 L7,StatusActive,Success,,,false,true,2020
+6927dddbd7cf344df901432d,2020-06-13T09:21:00.000Z,50,SpaceX,"SLC-40, Cape Canaveral AFS, Florida, USA",Falcon 9 Block 5 | Starlink V1 L8 & SkySat 16 to 18,StatusActive,Success,,,false,true,2020
+6927dddbd7cf344df901432e,2020-08-07T00:00:00.000Z,50,SpaceX,"LC-39A, Kennedy Space Center, Florida, USA",Falcon 9 Block 5 | Starlink V1 L9 & BlackSky,StatusActive,Success,,,false,true,2020
+6927dddbd7cf344df901432f,2018-09-10T04:45:00.000Z,50,SpaceX,"SLC-40, Cape Canaveral AFS, Florida, USA",Falcon 9 Block 5 | Telstar 18V / APStar 5C,StatusActive,Success,,,false,true,2018
+6927dddbd7cf344df9014330,2018-07-22T05:50:00.000Z,50,SpaceX,"SLC-40, Cape Canaveral AFS, Florida, USA",Falcon 9 Block 5 | Telstar 19V,StatusActive,Success,,,false,true,2018
+6927dddbd7cf344df9014331,2010-12-08T15:43:00.000Z,59.5,SpaceX,"SLC-40, Cape Canaveral AFS, Florida, USA",Falcon 9 v1.0 | COTS-1,StatusRetired,Success,,,false,true,2010
+6927dddbd7cf344df9014332,2012-05-22T07:44:00.000Z,59.5,SpaceX,"SLC-40, Cape Canaveral AFS, Florida, USA",Falcon 9 v1.0 | COTS-2+,StatusRetired,Success,,,false,true,2012
+6927dddbd7cf344df9014333,2013-03-01T15:10:00.000Z,59.5,SpaceX,"SLC-40, Cape Canaveral AFS, Florida, USA",Falcon 9 v1.0 | CRS-2,StatusRetired,Success,,,false,true,2013
+6927dddbd7cf344df9014334,2010-06-04T18:45:00.000Z,59.5,SpaceX,"SLC-40, Cape Canaveral AFS, Florida, USA",Falcon 9 v1.0 | Flight 1,StatusRetired,Success,,,false,true,2010
+6927dddbd7cf344df9014335,2015-03-02T03:50:00.000Z,56.5,SpaceX,"SLC-40, Cape Canaveral AFS, Florida, USA",Falcon 9 v1.1 | ABS-3A & EUTELSAT 115 West B,StatusRetired,Success,,,false,true,2015
+6927dddbd7cf344df9014336,2014-09-07T05:00:00.000Z,56.5,SpaceX,"SLC-40, Cape Canaveral AFS, Florida, USA",Falcon 9 v1.1 | AsiaSat 6,StatusRetired,Success,,,false,true,2014
+6927dddbd7cf344df9014337,2014-08-05T08:00:00.000Z,56.5,SpaceX,"SLC-40, Cape Canaveral AFS, Florida, USA",Falcon 9 v1.1 | AsiaSat 8,StatusRetired,Success,,,false,true,2014
+6927dddbd7cf344df9014338,2013-09-29T16:00:00.000Z,56.5,SpaceX,"SLC-4E, Vandenberg AFB, California, USA",Falcon 9 v1.1 | CASSIOPE,StatusRetired,Success,,,false,true,2013
+6927dddbd7cf344df9014339,2014-04-18T19:25:00.000Z,56.5,SpaceX,"SLC-40, Cape Canaveral AFS, Florida, USA",Falcon 9 v1.1 | CRS-3,StatusRetired,Success,,,false,true,2014
+6927dddbd7cf344df901433a,2014-09-21T05:52:00.000Z,56.5,SpaceX,"SLC-40, Cape Canaveral AFS, Florida, USA",Falcon 9 v1.1 | CRS-4,StatusRetired,Success,,,false,true,2014
+6927dddbd7cf344df901433b,2015-01-10T09:47:00.000Z,56.5,SpaceX,"SLC-40, Cape Canaveral AFS, Florida, USA",Falcon 9 v1.1 | CRS-5,StatusRetired,Success,,,false,true,2015
+6927dddbd7cf344df901433c,2015-04-15T20:10:00.000Z,56.5,SpaceX,"SLC-40, Cape Canaveral AFS, Florida, USA",Falcon 9 v1.1 | CRS-6,StatusRetired,Success,,,false,true,2015
+6927dddbd7cf344df901433d,2015-02-11T23:03:00.000Z,56.5,SpaceX,"SLC-40, Cape Canaveral AFS, Florida, USA",Falcon 9 v1.1 | DSCOVR,StatusRetired,Success,,,false,true,2015
+6927dddbd7cf344df901433e,2016-01-17T18:42:00.000Z,56.5,SpaceX,"SLC-4E, Vandenberg AFB, California, USA",Falcon 9 v1.1 | Jason-3,StatusRetired,Success,,,false,true,2016
+6927dddbd7cf344df901433f,2014-07-14T15:15:00.000Z,56.5,SpaceX,"SLC-40, Cape Canaveral AFS, Florida, USA",Falcon 9 v1.1 | OG2 Mission 1,StatusRetired,Success,,,false,true,2014
+6927dddbd7cf344df9014340,2013-12-03T22:41:00.000Z,56.5,SpaceX,"SLC-40, Cape Canaveral AFS, Florida, USA",Falcon 9 v1.1 | SES-8,StatusRetired,Success,,,false,true,2013
+6927dddbd7cf344df9014341,2014-01-06T22:06:00.000Z,56.5,SpaceX,"SLC-40, Cape Canaveral AFS, Florida, USA",Falcon 9 v1.1 | Thaicom 6,StatusRetired,Success,,,false,true,2014
+6927dddbd7cf344df9014342,2015-04-27T23:03:00.000Z,56.5,SpaceX,"SLC-40, Cape Canaveral AFS, Florida, USA",Falcon 9 v1.1 | Turkmen??lem52E/MonacoSat,StatusRetired,Success,,,false,true,2015
+6927dddbd7cf344df9014343,2019-04-11T22:35:00.000Z,90,SpaceX,"LC-39A, Kennedy Space Center, Florida, USA",Falcon Heavy | ArabSat 6A,StatusActive,Success,,,false,true,2019
+6927dddbd7cf344df9014344,2019-06-25T06:30:00.000Z,90,SpaceX,"LC-39A, Kennedy Space Center, Florida, USA",Falcon Heavy | STP-2,StatusActive,Success,,,false,true,2019
+6927dddbd7cf344df9014345,2018-02-06T20:45:00.000Z,90,SpaceX,"LC-39A, Kennedy Space Center, Florida, USA",Falcon Heavy | Test Flight,StatusActive,Success,,,false,true,2018
+6927dddbd7cf344df9014346,2014-01-05T10:48:00.000Z,47,ISRO,"Second Launch Pad, Satish Dhawan Space Centre, India",GSLV Mk II | GSAT-14,StatusActive,Success,,,false,true,2014
+6927dddbd7cf344df9014347,2015-08-27T11:22:00.000Z,47,ISRO,"Second Launch Pad, Satish Dhawan Space Centre, India",GSLV Mk II | GSAT-6,StatusActive,Success,,,false,true,2015
+6927dddbd7cf344df9014348,2018-03-29T11:26:00.000Z,47,ISRO,"Second Launch Pad, Satish Dhawan Space Centre, India",GSLV Mk II | GSAT-6A,StatusActive,Success,,,false,true,2018
+6927dddbd7cf344df9014349,2018-12-19T10:40:00.000Z,47,ISRO,"Second Launch Pad, Satish Dhawan Space Centre, India",GSLV Mk II | GSAT-7A,StatusActive,Success,,,false,true,2018
+6927dddbd7cf344df901434a,2017-05-05T11:27:00.000Z,47,ISRO,"Second Launch Pad, Satish Dhawan Space Centre, India",GSLV Mk II | GSAT-9,StatusActive,Success,,,false,true,2017
+6927dddbd7cf344df901434b,2016-09-08T11:20:00.000Z,47,ISRO,"Second Launch Pad, Satish Dhawan Space Centre, India",GSLV Mk II | INSAT-3DR,StatusActive,Success,,,false,true,2016
+6927dddbd7cf344df901434c,2019-07-22T09:13:00.000Z,62,ISRO,"Second Launch Pad, Satish Dhawan Space Centre, India",GSLV Mk III | Chandrayaan-2 lunar mission,StatusActive,Success,,,false,true,2019
+6927dddbd7cf344df901434d,2014-12-18T04:00:00.000Z,62,ISRO,"Second Launch Pad, Satish Dhawan Space Centre, India",GSLV Mk III | Demo Flight (CARE),StatusActive,Success,,,false,true,2014
+6927dddbd7cf344df901434e,2018-11-14T11:38:00.000Z,62,ISRO,"Second Launch Pad, Satish Dhawan Space Centre, India",GSLV Mk III | GSAT 29,StatusActive,Success,,,false,true,2018
+6927dddbd7cf344df901434f,2017-06-05T11:58:00.000Z,62,ISRO,"Second Launch Pad, Satish Dhawan Space Centre, India",GSLV Mk III | GSAT-19,StatusActive,Success,,,false,true,2017
+6927dddbd7cf344df9014350,2010-05-10T21:58:00.000Z,90,MHI,"LA-Y1, Tanegashima Space Center, Japan","H-IIA 202 | Akatsuki, IKAROS & Others",StatusActive,Success,,,false,true,2010
+6927dddbd7cf344df9014351,2016-02-17T08:45:00.000Z,90,MHI,"LA-Y1, Tanegashima Space Center, Japan","H-IIA 202 | Astro H, Horyu 4 & Kinshachi 2 and 3",StatusActive,Success,,,false,true,2016
+6927dddbd7cf344df9014352,2014-05-24T03:05:00.000Z,90,MHI,"LA-Y1, Tanegashima Space Center, Japan","H-IIA 202 | Daichi 2, SPROUT & Others",StatusActive,Success,,,false,true,2014
+6927dddbd7cf344df9014353,2017-12-23T01:26:00.000Z,90,MHI,"LA-Y1, Tanegashima Space Center, Japan",H-IIA 202 | GCOM-C & SLATS,StatusActive,Success,,,false,true,2017
+6927dddbd7cf344df9014354,2014-02-27T18:37:00.000Z,90,MHI,"LA-Y1, Tanegashima Space Center, Japan",H-IIA 202 | GPM-Core & Others,StatusActive,Success,,,false,true,2014
+6927dddbd7cf344df9014355,2014-12-03T04:22:00.000Z,90,MHI,"LA-Y1, Tanegashima Space Center, Japan",H-IIA 202 | Hayabusa 2 & Others,StatusActive,Success,,,false,true,2014
+6927dddbd7cf344df9014356,2014-10-07T05:16:00.000Z,90,MHI,"LA-Y1, Tanegashima Space Center, Japan",H-IIA 202 | Himawari 8,StatusActive,Success,,,false,true,2014
+6927dddbd7cf344df9014357,2016-11-02T06:20:00.000Z,90,MHI,"LA-Y1, Tanegashima Space Center, Japan",H-IIA 202 | Himawari 9,StatusActive,Success,,,false,true,2016
+6927dddbd7cf344df9014358,2020-07-19T21:58:00.000Z,90,JAXA,"LA-Y1, Tanegashima Space Center, Japan",H-IIA 202 | Hope Mars Mission,StatusActive,Success,,,false,true,2020
+6927dddbd7cf344df9014359,2018-10-29T04:08:00.000Z,90,MHI,"LA-Y1, Tanegashima Space Center, Japan","H-IIA 202 | Ibuki 2, KhalifaSat & Others",StatusActive,Success,,,false,true,2018
+6927dddbd7cf344df901435a,2009-01-23T03:54:00.000Z,90,MHI,"LA-Y1, Tanegashima Space Center, Japan","H-IIA 202 | Ibuki, Maido 1 & Others",StatusActive,Success,,,false,true,2009
+6927dddbd7cf344df901435b,2018-06-12T04:20:00.000Z,90,MHI,"LA-Y1, Tanegashima Space Center, Japan",H-IIA 202 | IGS Radar-6,StatusActive,Success,,,false,true,2018
+6927dddbd7cf344df901435c,2009-11-28T01:21:00.000Z,90,MHI,"LA-Y1, Tanegashima Space Center, Japan",H-IIA 202 | IGS-Optical 3,StatusActive,Success,,,false,true,2009
+6927dddbd7cf344df901435d,2011-09-23T04:36:00.000Z,90,MHI,"LA-Y1, Tanegashima Space Center, Japan",H-IIA 202 | IGS-Optical 4,StatusActive,Success,,,false,true,2011
+6927dddbd7cf344df901435e,2015-03-26T01:21:00.000Z,90,MHI,"LA-Y1, Tanegashima Space Center, Japan",H-IIA 202 | IGS-Optical 5,StatusActive,Success,,,false,true,2015
+6927dddbd7cf344df901435f,2013-01-27T04:40:00.000Z,90,MHI,"LA-Y1, Tanegashima Space Center, Japan",H-IIA 202 | IGS-Optical 5V & IGS-Radar 4,StatusActive,Success,,,false,true,2013
+6927dddbd7cf344df9014360,2018-02-27T04:34:00.000Z,90,MHI,"LA-Y1, Tanegashima Space Center, Japan",H-IIA 202 | IGS-Optical 6,StatusActive,Success,,,false,true,2018
+6927dddbd7cf344df9014361,2020-02-09T01:34:00.000Z,90,MHI,"LA-Y1, Tanegashima Space Center, Japan",H-IIA 202 | IGS-Optical 7,StatusActive,Success,,,false,true,2020
+6927dddbd7cf344df9014362,2011-12-12T01:21:00.000Z,90,MHI,"LA-Y1, Tanegashima Space Center, Japan",H-IIA 202 | IGS-Radar 3,StatusActive,Success,,,false,true,2011
+6927dddbd7cf344df9014363,2017-03-17T01:20:00.000Z,90,MHI,"LA-Y1, Tanegashima Space Center, Japan",H-IIA 202 | IGS-Radar 5,StatusActive,Success,,,false,true,2017
+6927dddbd7cf344df9014364,2015-02-01T01:21:00.000Z,90,MHI,"LA-Y1, Tanegashima Space Center, Japan",H-IIA 202 | IGS-Radar 5,StatusActive,Success,,,false,true,2015
+6927dddbd7cf344df9014365,2008-02-23T08:55:00.000Z,90,MHI,"LA-Y1, Tanegashima Space Center, Japan",H-IIA 202 | Kizuna,StatusActive,Success,,,false,true,2008
+6927dddbd7cf344df9014366,2011-09-11T11:17:00.000Z,90,MHI,"LA-Y1, Tanegashima Space Center, Japan",H-IIA 202 | Michibiki 1,StatusActive,Success,,,false,true,2011
+6927dddbd7cf344df9014367,2017-06-01T00:17:00.000Z,90,MHI,"LA-Y1, Tanegashima Space Center, Japan",H-IIA 202 | QZS-2,StatusActive,Success,,,false,true,2017
+6927dddbd7cf344df9014368,2017-10-09T22:01:00.000Z,90,MHI,"LA-Y1, Tanegashima Space Center, Japan",H-IIA 202 | QZS-4,StatusActive,Success,,,false,true,2017
+6927dddbd7cf344df9014369,2012-05-17T16:39:00.000Z,90,MHI,"LA-Y1, Tanegashima Space Center, Japan","H-IIA 202 | Shizuku, KOMPSAT 3 & Others",StatusActive,Success,,,false,true,2012
+6927dddbd7cf344df901436a,2009-09-10T17:01:00.000Z,112.5,MHI,"LA-Y2, Tanegashima Space Center, Japan",H-IIB | HTV-1,StatusRetired,Success,,,false,true,2009
+6927dddbd7cf344df901436b,2011-01-22T05:37:00.000Z,112.5,MHI,"LA-Y2, Tanegashima Space Center, Japan",H-IIB | HTV-2,StatusRetired,Success,,,false,true,2011
+6927dddbd7cf344df901436c,2012-07-21T02:06:00.000Z,112.5,MHI,"LA-Y2, Tanegashima Space Center, Japan",H-IIB | HTV-3,StatusRetired,Success,,,false,true,2012
+6927dddbd7cf344df901436d,2013-08-03T19:48:00.000Z,112.5,MHI,"LA-Y2, Tanegashima Space Center, Japan",H-IIB | HTV-4,StatusRetired,Success,,,false,true,2013
+6927dddbd7cf344df901436e,2015-08-19T11:50:00.000Z,112.5,MHI,"LA-Y2, Tanegashima Space Center, Japan",H-IIB | HTV-5,StatusRetired,Success,,,false,true,2015
+6927dddbd7cf344df901436f,2016-12-09T13:26:00.000Z,112.5,MHI,"LA-Y2, Tanegashima Space Center, Japan",H-IIB | HTV-6,StatusRetired,Success,,,false,true,2016
+6927dddbd7cf344df9014370,2018-09-22T17:52:00.000Z,112.5,MHI,"LA-Y2, Tanegashima Space Center, Japan",H-IIB | HTV-7,StatusRetired,Success,,,false,true,2018
+6927dddbd7cf344df9014371,2019-09-24T16:05:00.000Z,112.5,MHI,"LA-Y2, Tanegashima Space Center, Japan",H-IIB | HTV-8,StatusRetired,Success,,,false,true,2019
+6927dddbd7cf344df9014372,2020-05-20T17:31:00.000Z,112.5,MHI,"LA-Y2, Tanegashima Space Center, Japan",H-IIB | HTV-9,StatusRetired,Success,,,false,true,2020
+6927dddbd7cf344df9014373,2019-08-17T04:11:00.000Z,7.5,CASC,"Site 95, Jiuquan Satellite Launch Center, China",Jielong-1 | Tianqi-4 & Others,StatusActive,Success,,,false,true,2019
+6927dddbd7cf344df9014374,2018-12-21T23:51:00.000Z,5.3,CASC,"Site 95, Jiuquan Satellite Launch Center, China",Long March 11 | Hongyun-1,StatusActive,Success,,,false,true,2018
+6927dddbd7cf344df9014375,2018-01-19T04:12:00.000Z,5.3,CASC,"Site 95, Jiuquan Satellite Launch Center, China","Long March 11 | Jilin-1 07, 08 & Others",StatusActive,Success,,,false,true,2018
+6927dddbd7cf344df9014376,2019-01-21T05:42:00.000Z,5.3,CASC,"Site 95, Jiuquan Satellite Launch Center, China",Long March 11 | Jilin-1 Hyperspectral & Others,StatusActive,Success,,,false,true,2019
+6927dddbd7cf344df9014377,2015-09-25T00:00:00.000Z,5.3,CASC,"Site 95, Jiuquan Satellite Launch Center, China",Long March 11 | Pujian 1 & Others,StatusActive,Success,,,false,true,2015
+6927dddbd7cf344df9014378,2020-05-29T20:13:00.000Z,5.3,CASC,"Xichang Satellite Launch Center, China",Long March 11 | XJS-G and XJS-H,StatusActive,Success,,,false,true,2020
+6927dddbd7cf344df9014379,2016-11-09T23:42:00.000Z,5.3,CASC,"Site 95, Jiuquan Satellite Launch Center, China","Long March 11 | XPNAV 1, Xiaoxiang 1 & Others",StatusActive,Success,,,false,true,2016
+6927dddbd7cf344df901437a,2018-04-26T04:42:00.000Z,5.3,CASC,"Site 95, Jiuquan Satellite Launch Center, China",Long March 11 | Zhuhai-1 2A to 2D,StatusActive,Success,,,false,true,2018
+6927dddbd7cf344df901437b,2019-09-19T06:42:00.000Z,5.3,CASC,"Site 95, Jiuquan Satellite Launch Center, China",Long March 11 | Zhuhai-1 Group 03,StatusActive,Success,,,false,true,2019
+6927dddbd7cf344df901437c,2019-06-05T04:06:00.000Z,5.3,CASC,"Tai Rui Barge, Yellow Sea",Long March 11H | Jilin-1 & Others,StatusActive,Success,,,false,true,2019
+6927dddbd7cf344df901437d,2018-10-29T00:47:00.000Z,30.8,CASC,"Site 9401 (SLS-2), Jiuquan Satellite Launch Center, China","Long March 2C | CFOSAT, Zhaojin-1, Hongyan-1, & Others",StatusActive,Success,,,false,true,2018
+6927dddbd7cf344df901437e,2018-09-07T03:15:00.000Z,30.8,CASC,"Taiyuan Satellite Launch Center, China",Long March 2C | Haiyang 1C (HY-1C),StatusActive,Success,,,false,true,2018
+6927dddbd7cf344df901437f,2007-04-11T03:27:00.000Z,30.8,CASC,"LC-7, Taiyuan Satellite Launch Center, China",Long March 2C | Haiyang-1B,StatusActive,Success,,,false,true,2007
+6927dddbd7cf344df9014380,2020-06-10T18:31:00.000Z,30.8,CASC,"LC-9, Taiyuan Satellite Launch Center, China",Long March 2C | Haiyang-1D,StatusActive,Success,,,false,true,2020
+6927dddbd7cf344df9014381,2018-07-09T03:56:00.000Z,30.8,CASC,"Site 9401 (SLS-2), Jiuquan Satellite Launch Center, China",Long March 2C | PRSS-1 & PakTES-1A,StatusActive,Success,,,false,true,2018
+6927dddbd7cf344df9014382,2018-06-27T03:30:00.000Z,30.8,CASC,"LC-3, Xichang Satellite Launch Center, China",Long March 2C | XJSS A & B,StatusActive,Success,,,false,true,2018
+6927dddbd7cf344df9014383,2018-01-25T05:39:00.000Z,30.8,CASC,"LC-3, Xichang Satellite Launch Center, China","Long March 2C | Yaogan 30 J, K & L",StatusActive,Success,,,false,true,2018
+6927dddbd7cf344df9014384,2017-09-29T04:21:00.000Z,30.8,CASC,"LC-3, Xichang Satellite Launch Center, China","Long March 2C | Yaogan-30 A, B & C",StatusActive,Success,,,false,true,2017
+6927dddbd7cf344df9014385,2017-11-24T18:10:00.000Z,30.8,CASC,"LC-3, Xichang Satellite Launch Center, China","Long March 2C | Yaogan-30 D, E, & F",StatusActive,Success,,,false,true,2017
+6927dddbd7cf344df9014386,2017-12-25T19:44:00.000Z,30.8,CASC,"LC-3, Xichang Satellite Launch Center, China","Long March 2C | Yaogan-30 G, H & I",StatusActive,Success,,,false,true,2017
+6927dddbd7cf344df9014387,2019-07-26T03:57:00.000Z,30.8,CASC,"LC-3, Xichang Satellite Launch Center, China",Long March 2C | Yaogan-30-05,StatusActive,Success,,,false,true,2019
+6927dddbd7cf344df9014388,2020-03-24T03:43:00.000Z,30.8,CASC,"LC-3, Xichang Satellite Launch Center, China",Long March 2C | Yaogan-30-06,StatusActive,Success,,,false,true,2020
+6927dddbd7cf344df9014389,2018-10-09T02:43:00.000Z,30.8,CASC,"Site 9401 (SLS-2), Jiuquan Satellite Launch Center, China",Long March 2C | Yaogan-32 Group 01,StatusActive,Success,,,false,true,2018
+6927dddbd7cf344df901438a,2018-02-02T07:50:00.000Z,29.75,CASC,"Site 9401 (SLS-2), Jiuquan Satellite Launch Center, China",Long March 2D | CSES & Rideshares,StatusActive,Success,,,false,true,2018
+6927dddbd7cf344df901438b,2018-06-02T04:13:00.000Z,29.75,CASC,"Site 9401 (SLS-2), Jiuquan Satellite Launch Center, China",Long March 2D | Gaofen 6 & Luojia 1,StatusActive,Success,,,false,true,2018
+6927dddbd7cf344df901438c,2020-06-17T07:19:00.000Z,29.75,CASC,"Site 9401 (SLS-2), Jiuquan Satellite Launch Center, China","Long March 2D | Gaofen-9 03, Pixing III A & HEAD-5",StatusActive,Success,,,false,true,2020
+6927dddbd7cf344df901438d,2020-08-06T04:01:00.000Z,29.75,CASC,"Site 9401 (SLS-2), Jiuquan Satellite Launch Center, China",Long March 2D | Gaofen-9 04 & Q-SAT,StatusActive,Success,,,false,true,2020
+6927dddbd7cf344df901438e,2020-05-31T08:53:00.000Z,29.75,CASC,"Site 9401 (SLS-2), Jiuquan Satellite Launch Center, China",Long March 2D | Gaofen-9-02 & HEAD-4,StatusActive,Success,,,false,true,2020
+6927dddbd7cf344df901438f,2020-01-15T02:53:00.000Z,29.75,CASC,"LC-9, Taiyuan Satellite Launch Center, China",Long March 2D | Jilin-1 Wideband 01 & ??uSat-7/8,StatusActive,Success,,,false,true,2020
+6927dddbd7cf344df9014390,2017-12-03T04:11:00.000Z,29.75,CASC,"Site 9401 (SLS-2), Jiuquan Satellite Launch Center, China",Long March 2D | LKW-1,StatusActive,Success,,,false,true,2017
+6927dddbd7cf344df9014391,2017-12-23T04:14:00.000Z,29.75,CASC,"Site 9401 (SLS-2), Jiuquan Satellite Launch Center, China",Long March 2D | LKW-2,StatusActive,Success,,,false,true,2017
+6927dddbd7cf344df9014392,2018-01-13T07:20:00.000Z,29.75,CASC,"Site 9401 (SLS-2), Jiuquan Satellite Launch Center, China",Long March 2D | LKW-3,StatusActive,Success,,,false,true,2018
+6927dddbd7cf344df9014393,2018-03-17T07:10:00.000Z,29.75,CASC,"Site 9401 (SLS-2), Jiuquan Satellite Launch Center, China",Long March 2D | LKW-4,StatusActive,Success,,,false,true,2018
+6927dddbd7cf344df9014394,2016-08-15T17:40:00.000Z,29.75,CASC,"Site 9401 (SLS-2), Jiuquan Satellite Launch Center, China","Long March 2D | QUESS, Lixing-1, & 3CAT 2",StatusActive,Success,,,false,true,2016
+6927dddbd7cf344df9014395,2018-12-07T04:12:00.000Z,29.75,CASC,"Site 9401 (SLS-2), Jiuquan Satellite Launch Center, China","Long March 2D | SaudiSAT 5A, & 5B and Others",StatusActive,Success,,,false,true,2018
+6927dddbd7cf344df9014396,2016-04-05T17:38:00.000Z,29.75,CASC,"Site 9401 (SLS-2), Jiuquan Satellite Launch Center, China",Long March 2D | Shijian-10,StatusActive,Success,,,false,true,2016
+6927dddbd7cf344df9014397,2008-11-05T00:15:00.000Z,29.75,CASC,"Site 9401 (SLS-2), Jiuquan Satellite Launch Center, China",Long March 2D | Shiyan-3 & Chuangxin-1(02),StatusActive,Success,,,false,true,2008
+6927dddbd7cf344df9014398,2008-11-05T00:15:00.000Z,29.75,CASC,"Site 9401 (SLS-2), Jiuquan Satellite Launch Center, China",Long March 2D | Shiyan-3 & Chuangxin-1(02),StatusActive,Success,,,false,true,2008
+6927dddbd7cf344df9014399,2020-07-04T23:44:00.000Z,29.75,CASC,"Site 9401 (SLS-2), Jiuquan Satellite Launch Center, China",Long March 2D | Shiyan-6 02,StatusActive,Success,,,false,true,2020
+6927dddbd7cf344df901439a,2018-11-19T23:40:00.000Z,29.75,CASC,"Site 9401 (SLS-2), Jiuquan Satellite Launch Center, China","Long March 2D | Shiyan-6, Jiading-1 (OKW-01), & Others",StatusActive,Success,,,false,true,2018
+6927dddbd7cf344df901439b,2018-01-09T03:24:00.000Z,29.75,CASC,"LC-9, Taiyuan Satellite Launch Center, China",Long March 2D | SuperView 03 & 04,StatusActive,Success,,,false,true,2018
+6927dddbd7cf344df901439c,2016-12-21T19:22:00.000Z,29.75,CASC,"Site 9401 (SLS-2), Jiuquan Satellite Launch Center, China","Long March 2D | TanSat & Spark 1, 2",StatusActive,Success,,,false,true,2016
+6927dddbd7cf344df901439d,2017-10-09T04:13:00.000Z,29.75,CASC,"Site 9401 (SLS-2), Jiuquan Satellite Launch Center, China",Long March 2D | VRSS-2,StatusActive,Success,,,false,true,2017
+6927dddbd7cf344df901439e,2020-02-19T21:07:00.000Z,29.75,CASC,"LC-3, Xichang Satellite Launch Center, China",Long March 2D | XJS-C to F,StatusActive,Success,,,false,true,2020
+6927dddbd7cf344df901439f,2007-05-25T07:12:00.000Z,29.75,CASC,"Site 9401 (SLS-2), Jiuquan Satellite Launch Center, China",Long March 2D | Yaogan 2 & ZDPS-1,StatusActive,Success,,,false,true,2007
+6927dddbd7cf344df90143a0,2016-05-15T02:43:00.000Z,29.75,CASC,"Site 9401 (SLS-2), Jiuquan Satellite Launch Center, China",Long March 2D | Yaogan 30,StatusActive,Success,,,false,true,2016
+6927dddbd7cf344df90143a1,2016-11-11T23:14:00.000Z,29.75,CASC,"Site 9401 (SLS-2), Jiuquan Satellite Launch Center, China",Long March 2D | Yunhai-1,StatusActive,Success,,,false,true,2016
+6927dddbd7cf344df90143a2,2019-09-25T00:54:00.000Z,29.75,CASC,"Site 9401 (SLS-2), Jiuquan Satellite Launch Center, China",Long March 2D | Yunhai-1-02,StatusActive,Success,,,false,true,2019
+6927dddbd7cf344df90143a3,2016-03-29T20:11:00.000Z,69.7,CASC,"LC-2, Xichang Satellite Launch Center, China",Long March 3A | BeiDou IGSO-6,StatusActive,Success,,,false,true,2016
+6927dddbd7cf344df90143a4,2007-02-02T16:28:00.000Z,69.7,CASC,"LC-2, Xichang Satellite Launch Center, China",Long March 3A | Beidou-1D,StatusActive,Success,,,false,true,2007
+6927dddbd7cf344df90143a5,2018-07-09T20:50:00.000Z,69.7,CASC,"LC-2, Xichang Satellite Launch Center, China",Long March 3A | BeiDou-2 I7,StatusActive,Success,,,false,true,2018
+6927dddbd7cf344df90143a6,2007-04-13T20:11:00.000Z,69.7,CASC,"LC-2, Xichang Satellite Launch Center, China",Long March 3A | Compass-M1,StatusActive,Success,,,false,true,2007
+6927dddbd7cf344df90143a7,2018-06-05T13:07:00.000Z,69.7,CASC,"LC-2, Xichang Satellite Launch Center, China",Long March 3A | Fengyun 2H,StatusActive,Success,,,false,true,2018
+6927dddbd7cf344df90143a8,2007-05-31T16:08:00.000Z,69.7,CASC,"LC-2, Xichang Satellite Launch Center, China",Long March 3A | SinoSat 3,StatusActive,Success,,,false,true,2007
+6927dddbd7cf344df90143a9,2017-12-10T16:41:00.000Z,29.15,CASC,"LC-2, Xichang Satellite Launch Center, China",Long March 3B/E | Alcomsat-1,StatusActive,Success,,,false,true,2017
+6927dddbd7cf344df90143aa,2018-05-03T16:05:00.000Z,29.15,CASC,"LC-2, Xichang Satellite Launch Center, China",Long March 3B/E | Apstar 6C,StatusActive,Success,,,false,true,2018
+6927dddbd7cf344df90143ab,2020-07-09T12:11:00.000Z,29.15,CASC,"LC-3, Xichang Satellite Launch Center, China",Long March 3B/E | Apstar-6D,StatusActive,Success,,,false,true,2020
+6927dddbd7cf344df90143ac,2018-11-01T15:57:00.000Z,29.15,CASC,"LC-2, Xichang Satellite Launch Center, China",Long March 3B/E | Beidou-3 G1,StatusActive,Success,,,false,true,2018
+6927dddbd7cf344df90143ad,2020-03-09T11:55:00.000Z,29.15,CASC,"LC-2, Xichang Satellite Launch Center, China",Long March 3B/E | Beidou-3 G2,StatusActive,Success,,,false,true,2020
+6927dddbd7cf344df90143ae,2020-06-23T01:43:00.000Z,29.15,CASC,"LC-2, Xichang Satellite Launch Center, China",Long March 3B/E | Beidou-3 G3,StatusActive,Success,,,false,true,2020
+6927dddbd7cf344df90143af,2019-04-20T14:30:00.000Z,29.15,CASC,"LC-3, Xichang Satellite Launch Center, China",Long March 3B/E | Beidou-3 IGSO-1,StatusActive,Success,,,false,true,2019
+6927dddbd7cf344df90143b0,2019-06-24T18:09:00.000Z,29.15,CASC,"LC-3, Xichang Satellite Launch Center, China",Long March 3B/E | Beidou-3 IGSO-2,StatusActive,Success,,,false,true,2019
+6927dddbd7cf344df90143b1,2019-11-04T17:43:00.000Z,29.15,CASC,"LC-2, Xichang Satellite Launch Center, China",Long March 3B/E | Beidou-3 IGSO-3,StatusActive,Success,,,false,true,2019
+6927dddbd7cf344df90143b2,2016-01-15T16:57:00.000Z,29.15,CASC,"LC-3, Xichang Satellite Launch Center, China",Long March 3B/E | Belintersat 1,StatusActive,Success,,,false,true,2016
+6927dddbd7cf344df90143b3,2018-12-07T18:23:00.000Z,29.15,CASC,"LC-2, Xichang Satellite Launch Center, China",Long March 3B/E | Chang'e-4,StatusActive,Success,,,false,true,2018
+6927dddbd7cf344df90143b4,2019-08-19T12:03:00.000Z,29.15,CASC,"LC-2, Xichang Satellite Launch Center, China",Long March 3B/E | ChinaSat 18,StatusActive,Success,,,false,true,2019
+6927dddbd7cf344df90143b5,2016-12-10T16:11:00.000Z,29.15,CASC,"LC-3, Xichang Satellite Launch Center, China",Long March 3B/E | Fengyun 4A,StatusActive,Success,,,false,true,2016
+6927dddbd7cf344df90143b6,2007-05-13T16:01:00.000Z,29.15,CASC,"LC-2, Xichang Satellite Launch Center, China",Long March 3B/E | NIGCOMSAT-1,StatusActive,Success,,,false,true,2007
+6927dddbd7cf344df90143b7,2017-04-12T11:04:00.000Z,29.15,CASC,"LC-2, Xichang Satellite Launch Center, China",Long March 3B/E | Shijian 13,StatusActive,Success,,,false,true,2017
+6927dddbd7cf344df90143b8,2019-03-31T15:51:00.000Z,29.15,CASC,"LC-2, Xichang Satellite Launch Center, China",Long March 3B/E | Tianlian-2,StatusActive,Success,,,false,true,2019
+6927dddbd7cf344df90143b9,2016-08-05T16:22:00.000Z,29.15,CASC,"LC-3, Xichang Satellite Launch Center, China",Long March 3B/E | Tiantong-1 01,StatusActive,Success,,,false,true,2016
+6927dddbd7cf344df90143ba,2017-01-05T15:18:00.000Z,29.15,CASC,"LC-2, Xichang Satellite Launch Center, China",Long March 3B/E | TJS 2,StatusActive,Success,,,false,true,2017
+6927dddbd7cf344df90143bb,2019-10-17T15:21:00.000Z,29.15,CASC,"LC-3, Xichang Satellite Launch Center, China",Long March 3B/E | TJSW-4,StatusActive,Success,,,false,true,2019
+6927dddbd7cf344df90143bc,2020-01-07T15:20:00.000Z,29.15,CASC,"LC-2, Xichang Satellite Launch Center, China",Long March 3B/E | TJSW-5,StatusActive,Success,,,false,true,2020
+6927dddbd7cf344df90143bd,2008-10-29T16:53:00.000Z,29.15,CASC,"LC-2, Xichang Satellite Launch Center, China",Long March 3B/E | VENESAT 1,StatusActive,Success,,,false,true,2008
+6927dddbd7cf344df90143be,2019-01-10T17:11:00.000Z,29.15,CASC,"LC-2, Xichang Satellite Launch Center, China",Long March 3B/E | Zhongxing-2D (Chinasat-2D),StatusActive,Success,,,false,true,2019
+6927dddbd7cf344df90143bf,2019-03-09T16:28:00.000Z,29.15,CASC,"LC-3, Xichang Satellite Launch Center, China",Long March 3B/E | Zhongxing-6C,StatusActive,Success,,,false,true,2019
+6927dddbd7cf344df90143c0,2008-04-25T15:35:00.000Z,20.14,CASC,"LC-2, Xichang Satellite Launch Center, China",Long March 3C | Tianlian I-01,StatusActive,Success,,,false,true,2008
+6927dddbd7cf344df90143c1,2007-09-19T03:26:00.000Z,64.68,CASC,"LC-7, Taiyuan Satellite Launch Center, China",Long March 4B | CBERS-2B,StatusActive,Success,,,false,true,2007
+6927dddbd7cf344df90143c2,2019-12-20T03:22:00.000Z,64.68,CASC,"LC-9, Taiyuan Satellite Launch Center, China","Long March 4B | CBERS-4A, ETRSS-1 & Others",StatusActive,Success,,,false,true,2019
+6927dddbd7cf344df90143c3,2018-07-31T03:00:00.000Z,64.68,CASC,"LC-9, Taiyuan Satellite Launch Center, China",Long March 4B | Gaofen 11,StatusActive,Success,,,false,true,2018
+6927dddbd7cf344df90143c4,2020-07-03T03:10:00.000Z,64.68,CASC,"LC-9, Taiyuan Satellite Launch Center, China",Long March 4B | Gaofen Duomo & BY-02,StatusActive,Success,,,false,true,2020
+6927dddbd7cf344df90143c5,2019-11-03T03:22:00.000Z,64.68,CASC,"LC-9, Taiyuan Satellite Launch Center, China",Long March 4B | Gaofen-7,StatusActive,Success,,,false,true,2019
+6927dddbd7cf344df90143c6,2018-10-24T22:57:00.000Z,64.68,CASC,"LC-9, Taiyuan Satellite Launch Center, China",Long March 4B | Haiyang-2B,StatusActive,Success,,,false,true,2018
+6927dddbd7cf344df90143c7,2017-06-15T03:15:00.000Z,64.68,CASC,"Site 9401 (SLS-2), Jiuquan Satellite Launch Center, China",Long March 4B | HXMT & Others,StatusActive,Success,,,false,true,2017
+6927dddbd7cf344df90143c8,2016-06-29T03:21:00.000Z,64.68,CASC,"Site 9401 (SLS-2), Jiuquan Satellite Launch Center, China",Long March 4B | Shijian 16-02,StatusActive,Success,,,false,true,2016
+6927dddbd7cf344df90143c9,2008-10-25T01:15:00.000Z,64.68,CASC,"LC-9, Taiyuan Satellite Launch Center, China",Long March 4B | Shijian-6E & F,StatusActive,Success,,,false,true,2008
+6927dddbd7cf344df90143ca,2019-04-29T22:52:00.000Z,64.68,CASC,"Taiyuan Satellite Launch Center, China",Long March 4B | Tianhui-2 Group 01,StatusActive,Success,,,false,true,2019
+6927dddbd7cf344df90143cb,2016-05-30T03:17:00.000Z,64.68,CASC,"LC-9, Taiyuan Satellite Launch Center, China","Long March 4B | Ziyuan III-02 & ??uSat-1, 2",StatusActive,Success,,,false,true,2016
+6927dddbd7cf344df90143cc,2019-09-12T03:26:00.000Z,64.68,CASC,"LC-9, Taiyuan Satellite Launch Center, China","Long March 4B | Ziyuan-2D, BNU-1 & Taurus-1",StatusActive,Success,,,false,true,2019
+6927dddbd7cf344df90143cd,2020-07-25T03:13:00.000Z,64.68,CASC,"LC-9, Taiyuan Satellite Launch Center, China","Long March 4B | Ziyuan-3 03, Apocalypse-10 & NJU-HKU 1",StatusActive,Success,,,false,true,2020
+6927dddbd7cf344df90143ce,2017-11-14T18:35:00.000Z,64.68,CASC,"LC-9, Taiyuan Satellite Launch Center, China",Long March 4C | Fengyun 3D,StatusActive,Success,,,false,true,2017
+6927dddbd7cf344df90143cf,2008-05-27T03:02:00.000Z,64.68,CASC,"LC-7, Taiyuan Satellite Launch Center, China",Long March 4C | Fengyun-3A,StatusActive,Success,,,false,true,2008
+6927dddbd7cf344df90143d0,2019-10-04T18:51:00.000Z,64.68,CASC,"LC-9, Taiyuan Satellite Launch Center, China",Long March 4C | Gaofen 10 (Replacement),StatusActive,Success,,,false,true,2019
+6927dddbd7cf344df90143d1,2018-05-08T18:28:00.000Z,64.68,CASC,"LC-9, Taiyuan Satellite Launch Center, China",Long March 4C | Gaofen 5,StatusActive,Success,,,false,true,2018
+6927dddbd7cf344df90143d2,2018-03-31T03:22:00.000Z,64.68,CASC,"LC-9, Taiyuan Satellite Launch Center, China",Long March 4C | Gaofen-1 02-04,StatusActive,Success,,,false,true,2018
+6927dddbd7cf344df90143d3,2019-11-27T23:52:00.000Z,64.68,CASC,"LC-9, Taiyuan Satellite Launch Center, China",Long March 4C | Gaofen-12,StatusActive,Success,,,false,true,2019
+6927dddbd7cf344df90143d4,2016-08-09T22:55:00.000Z,64.68,CASC,"LC-9, Taiyuan Satellite Launch Center, China",Long March 4C | Gaofen-3,StatusActive,Success,,,false,true,2016
+6927dddbd7cf344df90143d5,2018-05-20T21:28:00.000Z,64.68,CASC,"LC-3, Xichang Satellite Launch Center, China","Long March 4C | Queqiao, Longjiang 1 & 2",StatusActive,Success,,,false,true,2018
+6927dddbd7cf344df90143d6,2007-11-11T22:48:00.000Z,64.68,CASC,"LC-7, Taiyuan Satellite Launch Center, China",Long March 4C | Yaogan 3,StatusActive,Success,,,false,true,2007
+6927dddbd7cf344df90143d7,2018-04-10T04:25:00.000Z,64.68,CASC,"Site 9401 (SLS-2), Jiuquan Satellite Launch Center, China","Long March 4C | Yaogan 31 A, B, & C",StatusActive,Success,,,false,true,2018
+6927dddbd7cf344df90143d8,2017-10-31T21:37:00.000Z,45,Northrop,"SLC-576E, Vandenberg AFB, California, USA",Minotaur C (Taurus) | SkySat & Flock-3m,StatusActive,Success,,,false,true,2017
+6927dddbd7cf344df90143d9,2007-04-24T06:48:00.000Z,40,Northrop,"LP-0B, Wallops Flight Facility, Virginia, USA",Minotaur I | NFIRE,StatusActive,Success,,,false,true,2007
+6927dddbd7cf344df90143da,2011-02-06T12:26:00.000Z,40,Northrop,"SLC-8, Vandenberg AFB, California, USA",Minotaur I | NROL-66,StatusActive,Success,,,false,true,2011
+6927dddbd7cf344df90143db,2011-06-30T03:09:00.000Z,40,Northrop,"LP-0B, Wallops Flight Facility, Virginia, USA",Minotaur I | ORS-1,StatusActive,Success,,,false,true,2011
+6927dddbd7cf344df90143dc,2013-11-20T01:15:00.000Z,40,Northrop,"LP-0B, Wallops Flight Facility, Virginia, USA",Minotaur I | ORS-3,StatusActive,Success,,,false,true,2013
+6927dddbd7cf344df90143dd,2009-05-19T23:55:00.000Z,40,Northrop,"LP-0B, Wallops Flight Facility, Virginia, USA",Minotaur I | TacSat-3 / PharmaSat / AeroCube 3 / HawkSat I / CP6,StatusActive,Success,,,false,true,2009
+6927dddbd7cf344df90143de,2020-07-15T13:46:00.000Z,46,Northrop,"LP-0B, Wallops Flight Facility, Virginia, USA",Minotaur IV | NROL-129,StatusActive,Success,,,false,true,2020
+6927dddbd7cf344df90143df,2017-08-25T06:04:00.000Z,46,Northrop,"SLC-46, Cape Canaveral AFS, Florida, USA",Minotaur IV | ORS-5,StatusActive,Success,,,false,true,2017
+6927dddbd7cf344df90143e0,2010-09-26T04:41:00.000Z,46,Northrop,"SLC-8, Vandenberg AFB, California, USA",Minotaur IV | SBSS,StatusActive,Success,,,false,true,2010
+6927dddbd7cf344df90143e1,2010-11-20T01:25:00.000Z,46,Northrop,"LP-1, Pacific Spaceport Complex, Alaska, USA",Minotaur IV | STP-S26,StatusActive,Success,,,false,true,2010
+6927dddbd7cf344df90143e2,2011-09-27T15:49:00.000Z,46,Northrop,"LP-1, Pacific Spaceport Complex, Alaska, USA",Minotaur IV | TacSat-4,StatusActive,Success,,,false,true,2011
+6927dddbd7cf344df90143e3,2013-09-07T03:27:00.000Z,55,Northrop,"LP-0B, Wallops Flight Facility, Virginia, USA",Minotaur V | LADEE,StatusActive,Success,,,false,true,2013
+6927dddbd7cf344df90143e4,2007-04-25T20:26:00.000Z,40,Northrop,"Stargazer, Vandenberg AFB, California, USA",Pegasus XL | AIM,StatusActive,Success,,,false,true,2007
+6927dddbd7cf344df90143e5,2008-04-15T17:01:00.000Z,40,Northrop,"Stargazer, Ronald Reagan Ballistic Missile Defense Test Site, Marshall Islands, USA",Pegasus XL | C/NOFS,StatusActive,Success,,,false,true,2008
+6927dddbd7cf344df90143e6,2016-12-15T13:37:00.000Z,40,Northrop,"Stargazer, Cape Canaveral AFS, Florida, USA",Pegasus XL | CYGNSS,StatusActive,Success,,,false,true,2016
+6927dddbd7cf344df90143e7,2008-10-19T17:47:00.000Z,40,Northrop,"Stargazer, Ronald Reagan Ballistic Missile Defense Test Site, Marshall Islands, USA",Pegasus XL | IBEX,StatusActive,Success,,,false,true,2008
+6927dddbd7cf344df90143e8,2019-10-11T01:59:00.000Z,40,Northrop,"Stargazer, Cape Canaveral AFS, Florida, USA",Pegasus XL | ICON,StatusActive,Success,,,false,true,2019
+6927dddbd7cf344df90143e9,2013-06-28T02:27:00.000Z,40,Northrop,"Stargazer, Vandenberg AFB, California, USA",Pegasus XL | IRIS,StatusActive,Success,,,false,true,2013
+6927dddbd7cf344df90143ea,2012-06-13T16:00:00.000Z,40,Northrop,"Stargazer, Ronald Reagan Ballistic Missile Defense Test Site, Marshall Islands, USA",Pegasus XL | NuSTAR,StatusActive,Success,,,false,true,2012
+6927dddbd7cf344df90143eb,2017-09-11T19:23:00.000Z,65,ILS,"Site 200/39, Baikonur Cosmodrome, Kazakhstan",Proton-M/Briz-M | Amazonas 5,StatusActive,Success,,,false,true,2017
+6927dddbd7cf344df90143ec,2017-09-28T18:52:00.000Z,65,VKS RF,"Site 200/39, Baikonur Cosmodrome, Kazakhstan",Proton-M/Briz-M | AsiaSat 9,StatusActive,Success,,,false,true,2017
+6927dddbd7cf344df90143ed,2018-12-21T00:20:00.000Z,65,VKS RF,"Site 200/39, Baikonur Cosmodrome, Kazakhstan",Proton-M/Briz-M | Blagovest No.13L,StatusActive,Success,,,false,true,2018
+6927dddbd7cf344df90143ee,2017-08-16T22:07:00.000Z,65,VKS RF,"Site 81/24, Baikonur Cosmodrome, Kazakhstan",Proton-M/Briz-M | Blagovest-11L,StatusActive,Success,,,false,true,2017
+6927dddbd7cf344df90143ef,2018-04-18T22:12:00.000Z,65,VKS RF,"Site 81/24, Baikonur Cosmodrome, Kazakhstan",Proton-M/Briz-M | Blagovest-12L,StatusActive,Success,,,false,true,2018
+6927dddbd7cf344df90143f0,2019-08-05T21:56:00.000Z,65,Roscosmos,"Site 81/24, Baikonur Cosmodrome, Kazakhstan",Proton-M/Briz-M | Cosmos 2539,StatusActive,Success,,,false,true,2019
+6927dddbd7cf344df90143f1,2017-06-08T03:45:00.000Z,65,ILS,"Site 81/24, Baikonur Cosmodrome, Kazakhstan",Proton-M/Briz-M | Echostar 21,StatusActive,Success,,,false,true,2017
+6927dddbd7cf344df90143f2,2020-07-30T21:25:00.000Z,65,Roscosmos,"Site 200/39, Baikonur Cosmodrome, Kazakhstan",Proton-M/Briz-M | Ekspress-80 & Ekspress-103,StatusActive,Success,,,false,true,2020
+6927dddbd7cf344df90143f3,2019-10-09T10:17:00.000Z,65,ILS,"Site 200/39, Baikonur Cosmodrome, Kazakhstan",Proton-M/Briz-M | Eutelsat 5 West B & MEV-1,StatusActive,Success,,,false,true,2019
+6927dddbd7cf344df90143f4,2016-01-29T22:20:00.000Z,65,ILS,"Site 200/39, Baikonur Cosmodrome, Kazakhstan",Proton-M/Briz-M | Eutelsat 9B,StatusActive,Success,,,false,true,2016
+6927dddbd7cf344df90143f5,2016-03-14T09:31:00.000Z,65,Roscosmos,"Site 200/39, Baikonur Cosmodrome, Kazakhstan",Proton-M/Briz-M | ExoMars Trace Gas Orbiter & Schiaparelli EDM,StatusActive,Success,,,false,true,2016
+6927dddbd7cf344df90143f6,2016-06-09T07:10:00.000Z,65,ILS,"Site 81/24, Baikonur Cosmodrome, Kazakhstan",Proton-M/Briz-M | Intelsat 31 / DLA-2,StatusActive,Success,,,false,true,2016
+6927dddbd7cf344df90143f7,2019-05-30T17:42:00.000Z,65,Roscosmos,"Site 200/39, Baikonur Cosmodrome, Kazakhstan",Proton-M/Briz-M | Yamal-601,StatusActive,Success,,,false,true,2019
+6927dddbd7cf344df90143f8,2019-12-24T12:03:00.000Z,65,Roscosmos,"Site 81/24, Baikonur Cosmodrome, Kazakhstan",Proton-M/DM-3 | Elektro-L n†­3,StatusActive,Success,,,false,true,2019
+6927dddbd7cf344df90143f9,2019-07-13T12:31:00.000Z,65,Roscosmos,"Site 81/24, Baikonur Cosmodrome, Kazakhstan",Proton-M/DM-3 | Spektr-RG,StatusActive,Success,,,false,true,2019
+6927dddbd7cf344df90143fa,2007-04-23T10:00:00.000Z,21,ISRO,"Second Launch Pad, Satish Dhawan Space Centre, India",PSLV-CA | AGILE & AAM,StatusActive,Success,,,false,true,2007
+6927dddbd7cf344df90143fb,2008-04-28T03:53:00.000Z,21,ISRO,"Second Launch Pad, Satish Dhawan Space Centre, India",PSLV-CA | Cartosat-2A & Rideshares,StatusActive,Success,,,false,true,2008
+6927dddbd7cf344df90143fc,2010-07-12T03:52:00.000Z,21,ISRO,"First Launch Pad, Satish Dhawan Space Centre, India",PSLV-CA | Cartosat-2B & Rideshares,StatusActive,Success,,,false,true,2010
+6927dddbd7cf344df90143fd,2018-11-29T04:27:00.000Z,21,ISRO,"First Launch Pad, Satish Dhawan Space Centre, India",PSLV-CA | HySIS,StatusActive,Success,,,false,true,2018
+6927dddbd7cf344df90143fe,2011-10-12T05:31:00.000Z,21,ISRO,"First Launch Pad, Satish Dhawan Space Centre, India",PSLV-CA | Megha-Tropiques & Rideshares,StatusActive,Success,,,false,true,2011
+6927dddbd7cf344df90143ff,2009-09-23T06:21:00.000Z,21,ISRO,"First Launch Pad, Satish Dhawan Space Centre, India",PSLV-CA | Oceansat-2 & Rideshares,StatusActive,Success,,,false,true,2009
+6927dddbd7cf344df9014400,2009-04-20T01:15:00.000Z,21,ISRO,"Second Launch Pad, Satish Dhawan Space Centre, India",PSLV-CA | RISAT-2 & ANUSAT,StatusActive,Success,,,false,true,2009
+6927dddbd7cf344df9014401,2019-05-22T00:00:00.000Z,21,ISRO,"First Launch Pad, Satish Dhawan Space Centre, India",PSLV-CA | RISAT-2B,StatusActive,Success,,,false,true,2019
+6927dddbd7cf344df9014402,2013-02-25T12:31:00.000Z,21,ISRO,"First Launch Pad, Satish Dhawan Space Centre, India",PSLV-CA | SARAL & Rideshares,StatusActive,Success,,,false,true,2013
+6927dddbd7cf344df9014403,2012-09-09T04:23:00.000Z,21,ISRO,"First Launch Pad, Satish Dhawan Space Centre, India",PSLV-CA | SPOT-6 & mRESINS & PROITERES,StatusActive,Success,,,false,true,2012
+6927dddbd7cf344df9014404,2014-06-30T04:22:00.000Z,21,ISRO,"First Launch Pad, Satish Dhawan Space Centre, India",PSLV-CA | SPOT-7 & Rideshares,StatusActive,Success,,,false,true,2014
+6927dddbd7cf344df9014405,2018-09-16T16:38:00.000Z,21,ISRO,"First Launch Pad, Satish Dhawan Space Centre, India",PSLV-CA | SSTL-1 & NovaSAR-S,StatusActive,Success,,,false,true,2018
+6927dddbd7cf344df9014406,2008-01-21T03:45:00.000Z,21,ISRO,"First Launch Pad, Satish Dhawan Space Centre, India",PSLV-CA | TecSAR,StatusActive,Success,,,false,true,2008
+6927dddbd7cf344df9014407,2015-12-16T12:30:00.000Z,21,ISRO,"First Launch Pad, Satish Dhawan Space Centre, India",PSLV-CA | TeLEOS-1 & Rideshares,StatusActive,Success,,,false,true,2015
+6927dddbd7cf344df9014408,2007-01-10T03:54:00.000Z,25,ISRO,"First Launch Pad, Satish Dhawan Space Centre, India",PSLV-G | Cartosat-2 & SRE-1 & Rideshares,StatusRetired,Success,,,false,true,2007
+6927dddbd7cf344df9014409,2011-04-20T04:42:00.000Z,25,ISRO,"First Launch Pad, Satish Dhawan Space Centre, India",PSLV-G | ResourceSat-2 & X-Sat & YouthSat,StatusRetired,Success,,,false,true,2011
+6927dddbd7cf344df901440a,2016-09-26T03:42:00.000Z,25,ISRO,"First Launch Pad, Satish Dhawan Space Centre, India",PSLV-G | ScatSat-1 & Rideshares,StatusRetired,Success,,,false,true,2016
+6927dddbd7cf344df901440b,2019-04-01T03:57:00.000Z,21,ISRO,"Second Launch Pad, Satish Dhawan Space Centre, India",PSLV-QL | EMISAT & Rideshares,StatusActive,Success,,,false,true,2019
+6927dddbd7cf344df901440c,2019-12-11T09:55:00.000Z,21,ISRO,"First Launch Pad, Satish Dhawan Space Centre, India",PSLV-QL | RISAT 2BR1,StatusActive,Success,,,false,true,2019
+6927dddbd7cf344df901440d,2015-09-28T04:30:00.000Z,31,ISRO,"First Launch Pad, Satish Dhawan Space Centre, India",PSLV-XL | Astrosat & Rideshares,StatusActive,Success,,,false,true,2015
+6927dddbd7cf344df901440e,2016-06-22T03:56:00.000Z,31,ISRO,"Second Launch Pad, Satish Dhawan Space Centre, India",PSLV-XL | Cartosat-2C & Rideshares,StatusActive,Success,,,false,true,2016
+6927dddbd7cf344df901440f,2017-02-15T03:58:00.000Z,31,ISRO,"First Launch Pad, Satish Dhawan Space Centre, India",PSLV-XL | Cartosat-2D & Rideshares,StatusActive,Success,,,false,true,2017
+6927dddbd7cf344df9014410,2017-06-23T03:59:00.000Z,31,ISRO,"First Launch Pad, Satish Dhawan Space Centre, India",PSLV-XL | Cartosat-2E & Rideshares,StatusActive,Success,,,false,true,2017
+6927dddbd7cf344df9014411,2018-01-12T03:58:00.000Z,31,ISRO,"First Launch Pad, Satish Dhawan Space Centre, India",PSLV-XL | Cartosat-2F & Rideshares,StatusActive,Success,,,false,true,2018
+6927dddbd7cf344df9014412,2019-11-27T03:58:00.000Z,31,ISRO,"Second Launch Pad, Satish Dhawan Space Centre, India",PSLV-XL | Cartosat-3 & Rideshares,StatusActive,Success,,,false,true,2019
+6927dddbd7cf344df9014413,2008-10-22T00:52:00.000Z,31,ISRO,"Second Launch Pad, Satish Dhawan Space Centre, India",PSLV-XL | Chandrayaan-1,StatusActive,Success,,,false,true,2008
+6927dddbd7cf344df9014414,2011-07-15T11:18:00.000Z,31,ISRO,"Second Launch Pad, Satish Dhawan Space Centre, India",PSLV-XL | GSAT-12,StatusActive,Success,,,false,true,2011
+6927dddbd7cf344df9014415,2013-07-01T18:11:00.000Z,31,ISRO,"First Launch Pad, Satish Dhawan Space Centre, India",PSLV-XL | IRNSS-1A,StatusActive,Success,,,false,true,2013
+6927dddbd7cf344df9014416,2014-04-04T11:44:00.000Z,31,ISRO,"First Launch Pad, Satish Dhawan Space Centre, India",PSLV-XL | IRNSS-1B,StatusActive,Success,,,false,true,2014
+6927dddbd7cf344df9014417,2014-10-16T20:02:00.000Z,31,ISRO,"First Launch Pad, Satish Dhawan Space Centre, India",PSLV-XL | IRNSS-1C,StatusActive,Success,,,false,true,2014
+6927dddbd7cf344df9014418,2015-03-28T11:49:00.000Z,31,ISRO,"Second Launch Pad, Satish Dhawan Space Centre, India",PSLV-XL | IRNSS-1D,StatusActive,Success,,,false,true,2015
+6927dddbd7cf344df9014419,2016-01-20T04:01:00.000Z,31,ISRO,"Second Launch Pad, Satish Dhawan Space Centre, India",PSLV-XL | IRNSS-1E,StatusActive,Success,,,false,true,2016
+6927dddbd7cf344df901441a,2016-03-10T10:31:00.000Z,31,ISRO,"Second Launch Pad, Satish Dhawan Space Centre, India",PSLV-XL | IRNSS-1F,StatusActive,Success,,,false,true,2016
+6927dddbd7cf344df901441b,2016-04-28T07:20:00.000Z,31,ISRO,"First Launch Pad, Satish Dhawan Space Centre, India",PSLV-XL | IRNSS-1G,StatusActive,Success,,,false,true,2016
+6927dddbd7cf344df901441c,2018-04-11T22:34:00.000Z,31,ISRO,"First Launch Pad, Satish Dhawan Space Centre, India",PSLV-XL | IRNSS-1I,StatusActive,Success,,,false,true,2018
+6927dddbd7cf344df901441d,2013-11-05T09:08:00.000Z,31,ISRO,"First Launch Pad, Satish Dhawan Space Centre, India",PSLV-XL | Mars Orbiter Mission,StatusActive,Success,,,false,true,2013
+6927dddbd7cf344df901441e,2012-04-26T00:00:00.000Z,31,ISRO,"First Launch Pad, Satish Dhawan Space Centre, India",PSLV-XL | PSLV- C19 RISAT-1,StatusActive,Success,,,false,true,2012
+6927dddbd7cf344df901441f,2016-12-07T04:54:00.000Z,31,ISRO,"First Launch Pad, Satish Dhawan Space Centre, India",PSLV-XL | Resourcesat-2A,StatusActive,Success,,,false,true,2016
+6927dddbd7cf344df9014420,2012-04-26T00:17:00.000Z,31,ISRO,"First Launch Pad, Satish Dhawan Space Centre, India",PSLV-XL | RISAT-1,StatusActive,Success,,,false,true,2012
+6927dddbd7cf344df9014421,2015-07-10T16:28:00.000Z,31,ISRO,"First Launch Pad, Satish Dhawan Space Centre, India",PSLV-XL | UK-DMC3A/B/C & Rideshares,StatusActive,Success,,,false,true,2015
+6927dddbd7cf344df9014422,2008-05-23T15:20:00.000Z,41.8,VKS RF,"Site 133/3, Plesetsk Cosmodrome, Russia","Rokot/Briz KM | Cosmos 2437 to 2439, Youbilielnyi",StatusRetired,Success,,,false,true,2008
+6927dddbd7cf344df9014423,2009-07-06T01:26:00.000Z,41.8,VKS RF,"Site 133/3, Plesetsk Cosmodrome, Russia",Rokot/Briz KM | Cosmos 2451 to 2453,StatusRetired,Success,,,false,true,2009
+6927dddbd7cf344df9014424,2010-09-08T03:30:00.000Z,41.8,VKS RF,"Site 133/3, Plesetsk Cosmodrome, Russia","Rokot/Briz KM | Cosmos 2467, 2468 and Goniets-M 12",StatusRetired,Success,,,false,true,2010
+6927dddbd7cf344df9014425,2012-07-28T01:35:00.000Z,41.8,VKS RF,"Site 133/3, Plesetsk Cosmodrome, Russia",Rokot/Briz KM | Cosmos 2481 & Goniets-M 13 and 15,StatusRetired,Success,,,false,true,2012
+6927dddbd7cf344df9014426,2013-12-25T00:31:00.000Z,41.8,VKS RF,"Site 133/3, Plesetsk Cosmodrome, Russia",Rokot/Briz KM | Cosmos 2488 to 2491,StatusRetired,Success,,,false,true,2013
+6927dddbd7cf344df9014427,2014-05-23T05:27:00.000Z,41.8,VKS RF,"Site 133/3, Plesetsk Cosmodrome, Russia",Rokot/Briz KM | Cosmos 2496 to 2499,StatusRetired,Success,,,false,true,2014
+6927dddbd7cf344df9014428,2015-03-31T13:47:00.000Z,41.8,VKS RF,"Site 133/3, Plesetsk Cosmodrome, Russia",Rokot/Briz KM | Cosmos 2504 & Goniets-M 21 to 23,StatusRetired,Success,,,false,true,2015
+6927dddbd7cf344df9014429,2015-09-23T21:59:00.000Z,41.8,VKS RF,"Site 133/3, Plesetsk Cosmodrome, Russia",Rokot/Briz KM | Cosmos 2507 to 2509,StatusRetired,Success,,,false,true,2015
+6927dddbd7cf344df901442a,2016-06-04T14:00:00.000Z,41.8,VKS RF,"Site 133/3, Plesetsk Cosmodrome, Russia",Rokot/Briz KM | Cosmos 2517,StatusRetired,Success,,,false,true,2016
+6927dddbd7cf344df901442b,2018-11-30T02:27:00.000Z,41.8,VKS RF,"Site 133/3, Plesetsk Cosmodrome, Russia",Rokot/Briz KM | Cosmos 2530 to 2532,StatusRetired,Success,,,false,true,2018
+6927dddbd7cf344df901442c,2019-08-30T14:00:00.000Z,41.8,VKS RF,"Site 133/3, Plesetsk Cosmodrome, Russia",Rokot/Briz KM | Cosmos 2540,StatusRetired,Success,,,false,true,2019
+6927dddbd7cf344df901442d,2009-03-17T14:21:00.000Z,41.8,Eurockot,"Site 133/3, Plesetsk Cosmodrome, Russia",Rokot/Briz KM | GOCE,StatusRetired,Success,,,false,true,2009
+6927dddbd7cf344df901442e,2019-12-26T23:11:00.000Z,41.8,VKS RF,"Site 133/3, Plesetsk Cosmodrome, Russia","Rokot/Briz KM | Gonets-M ???24, 25, 26 [block-15] & Blits-M1",StatusRetired,Success,,,false,true,2019
+6927dddbd7cf344df901442f,2013-09-11T23:23:00.000Z,41.8,VKS RF,"Site 133/3, Plesetsk Cosmodrome, Russia","Rokot/Briz KM | Goniets-M 14, 16 and 17",StatusRetired,Success,,,false,true,2013
+6927dddbd7cf344df9014430,2014-07-03T12:43:00.000Z,41.8,VKS RF,"Site 133/3, Plesetsk Cosmodrome, Russia",Rokot/Briz KM | Goniets-M 18 to 20,StatusRetired,Success,,,false,true,2014
+6927dddbd7cf344df9014431,2016-02-16T17:57:00.000Z,41.8,Eurockot,"Site 133/3, Plesetsk Cosmodrome, Russia",Rokot/Briz KM | Sentinel-3A,StatusRetired,Success,,,false,true,2016
+6927dddbd7cf344df9014432,2018-04-25T17:57:00.000Z,41.8,Eurockot,"Site 133/3, Plesetsk Cosmodrome, Russia",Rokot/Briz KM | Sentinel-3B,StatusRetired,Success,,,false,true,2018
+6927dddbd7cf344df9014433,2017-10-13T09:27:00.000Z,41.8,Eurockot,"Site 133/3, Plesetsk Cosmodrome, Russia",Rokot/Briz KM | Sentinel-5P,StatusRetired,Success,,,false,true,2017
+6927dddbd7cf344df9014434,2010-06-02T01:59:00.000Z,41.8,Eurockot,"Site 133/3, Plesetsk Cosmodrome, Russia",Rokot/Briz KM | SERVIS-2,StatusRetired,Success,,,false,true,2010
+6927dddbd7cf344df9014435,2009-11-02T01:50:00.000Z,41.8,Eurockot,"Site 133/3, Plesetsk Cosmodrome, Russia",Rokot/Briz KM | SMOS and Proba-2,StatusRetired,Success,,,false,true,2009
+6927dddbd7cf344df9014436,2013-11-22T12:02:00.000Z,41.8,VKS RF,"Site 133/3, Plesetsk Cosmodrome, Russia",Rokot/Briz KM | SWARM,StatusRetired,Success,,,false,true,2013
+6927dddbd7cf344df9014437,2016-03-24T09:42:00.000Z,48.5,VKS RF,"Site 43/4, Plesetsk Cosmodrome, Russia",Soyuz 2.1a | Bars-M 2L,StatusActive,Success,,,false,true,2016
+6927dddbd7cf344df9014438,2016-03-31T16:23:00.000Z,48.5,Roscosmos,"Site 31/6, Baikonur Cosmodrome, Kazakhstan",Soyuz 2.1a | Progress MS-02,StatusActive,Success,,,false,true,2016
+6927dddbd7cf344df9014439,2017-06-14T09:20:00.000Z,48.5,Roscosmos,"Site 31/6, Baikonur Cosmodrome, Kazakhstan",Soyuz 2.1a | Progress MS-06 (67P),StatusActive,Success,,,false,true,2017
+6927dddbd7cf344df901443a,2017-10-14T08:46:00.000Z,48.5,Roscosmos,"Site 31/6, Baikonur Cosmodrome, Kazakhstan",Soyuz 2.1a | Progress MS-07 (68P),StatusActive,Success,,,false,true,2017
+6927dddbd7cf344df901443b,2018-02-13T08:13:00.000Z,48.5,Roscosmos,"Site 31/6, Baikonur Cosmodrome, Kazakhstan",Soyuz 2.1a | Progress MS-08 (69P),StatusActive,Success,,,false,true,2018
+6927dddbd7cf344df901443c,2018-07-09T21:51:00.000Z,48.5,Roscosmos,"Site 31/6, Baikonur Cosmodrome, Kazakhstan",Soyuz 2.1a | Progress MS-09 (70P),StatusActive,Success,,,false,true,2018
+6927dddbd7cf344df901443d,2019-04-04T11:01:00.000Z,48.5,Roscosmos,"Site 31/6, Baikonur Cosmodrome, Kazakhstan",Soyuz 2.1a | Progress MS-11 (72P),StatusActive,Success,,,false,true,2019
+6927dddbd7cf344df901443e,2019-07-31T12:10:00.000Z,48.5,Roscosmos,"Site 31/6, Baikonur Cosmodrome, Kazakhstan",Soyuz 2.1a | Progress MS-12,StatusActive,Success,,,false,true,2019
+6927dddbd7cf344df901443f,2019-12-06T09:34:00.000Z,48.5,Roscosmos,"Site 31/6, Baikonur Cosmodrome, Kazakhstan",Soyuz 2.1a | Progress MS-13 (74P),StatusActive,Success,,,false,true,2019
+6927dddbd7cf344df9014440,2020-04-25T01:51:00.000Z,48.5,Roscosmos,"Site 31/6, Baikonur Cosmodrome, Kazakhstan",Soyuz 2.1a | Progress MS-14,StatusActive,Success,,,false,true,2020
+6927dddbd7cf344df9014441,2020-07-23T14:26:00.000Z,48.5,Roscosmos,"Site 31/6, Baikonur Cosmodrome, Kazakhstan",Soyuz 2.1a | Progress MS-15,StatusActive,Success,,,false,true,2020
+6927dddbd7cf344df9014442,2019-08-22T03:38:00.000Z,48.5,Roscosmos,"Site 31/6, Baikonur Cosmodrome, Kazakhstan",Soyuz 2.1a | Soyuz MS-14 (60S),StatusActive,Success,,,false,true,2019
+6927dddbd7cf344df9014443,2020-04-09T08:05:00.000Z,48.5,Roscosmos,"Site 31/6, Baikonur Cosmodrome, Kazakhstan",Soyuz 2.1a | Soyuz MS-16,StatusActive,Success,,,false,true,2020
+6927dddbd7cf344df9014444,2018-12-27T02:07:00.000Z,48.5,Roscosmos,"Site 1S, Vostochny Cosmodrome, Russia",Soyuz 2.1a/Fregat | Kanopus-V No. 5-6 & Rideshares,StatusActive,Success,,,false,true,2018
+6927dddbd7cf344df9014445,2018-02-01T02:07:00.000Z,48.5,Roscosmos,"Site 1S, Vostochny Cosmodrome, Russia",Soyuz 2.1a/Fregat-M | Kanopus-V No. 3-4 & Rideshares,StatusActive,Success,,,false,true,2018
+6927dddbd7cf344df9014446,2019-07-30T05:56:00.000Z,48.5,VKS RF,"Site 43/4, Plesetsk Cosmodrome, Russia",Soyuz 2.1a/Fregat-M | Meridian-M n†­18L,StatusActive,Success,,,false,true,2019
+6927dddbd7cf344df9014447,2020-02-20T08:24:00.000Z,48.5,VKS RF,"Site 43/3, Plesetsk Cosmodrome, Russia",Soyuz 2.1a/Fregat-M | Meridian-M n†­19L,StatusActive,Success,,,false,true,2020
+6927dddbd7cf344df9014448,2017-12-02T10:43:00.000Z,35,VKS RF,"Site 43/4, Plesetsk Cosmodrome, Russia",Soyuz 2.1b | Cosmos 2524,StatusActive,Success,,,false,true,2017
+6927dddbd7cf344df9014449,2018-10-25T00:15:00.000Z,35,Roscosmos,"Site 43/4, Plesetsk Cosmodrome, Russia",Soyuz 2.1b | Lotus-S No.4,StatusActive,Success,,,false,true,2018
+6927dddbd7cf344df901444a,2016-03-13T18:56:00.000Z,35,Roscosmos,"Site 31/6, Baikonur Cosmodrome, Kazakhstan",Soyuz 2.1b | Resurs-P No.3,StatusActive,Success,,,false,true,2016
+6927dddbd7cf344df901444b,2019-09-26T07:46:00.000Z,48.5,VKS RF,"Site 43/4, Plesetsk Cosmodrome, Russia",Soyuz 2.1b/Fregat | Cosmos 2541,StatusActive,Success,,,false,true,2019
+6927dddbd7cf344df901444c,2019-12-11T08:54:00.000Z,48.5,VKS RF,"Site 43/3, Plesetsk Cosmodrome, Russia",Soyuz 2.1b/Fregat | Cosmos 2544,StatusActive,Success,,,false,true,2019
+6927dddbd7cf344df901444d,2016-02-07T00:21:00.000Z,48.5,VKS RF,"Site 43/4, Plesetsk Cosmodrome, Russia",Soyuz 2.1b/Fregat | GLONASS-M No.50S,StatusActive,Success,,,false,true,2016
+6927dddbd7cf344df901444e,2016-05-29T08:44:00.000Z,48.5,VKS RF,"Site 43/4, Plesetsk Cosmodrome, Russia",Soyuz 2.1b/Fregat | GLONASS-M No.51S,StatusActive,Success,,,false,true,2016
+6927dddbd7cf344df901444f,2018-11-03T20:17:00.000Z,48.5,VKS RF,"Site 43/4, Plesetsk Cosmodrome, Russia",Soyuz 2.1b/Fregat | GLONASS-M No.54S,StatusActive,Success,,,false,true,2018
+6927dddbd7cf344df9014450,2020-02-06T21:42:00.000Z,48.5,Arianespace,"Site 31/6, Baikonur Cosmodrome, Kazakhstan",Soyuz 2.1b/Fregat | OneWeb #2,StatusActive,Success,,,false,true,2020
+6927dddbd7cf344df9014451,2020-03-21T17:06:00.000Z,48.5,Arianespace,"Site 31/6, Baikonur Cosmodrome, Kazakhstan",Soyuz 2.1b/Fregat | OneWeb #3,StatusActive,Success,,,false,true,2020
+6927dddbd7cf344df9014452,2011-12-17T02:03:00.000Z,80,Arianespace,"ELS, Guiana Space Centre, French Guiana, France","Soyuz ST-A/Fregat | Pl??iades 1A, SSOT, Elisa",StatusActive,Success,,,false,true,2011
+6927dddbd7cf344df9014453,2012-12-02T02:02:00.000Z,80,Arianespace,"ELS, Guiana Space Centre, French Guiana, France",Soyuz ST-A/Fregat | Pl??iades 1B,StatusActive,Success,,,false,true,2012
+6927dddbd7cf344df9014454,2007-06-08T23:38:00.000Z,450,NASA,"LC-39A, Kennedy Space Center, Florida, USA",Space Shuttle Atlantis | STS-117,StatusRetired,Success,,,false,true,2007
+6927dddbd7cf344df9014455,2008-02-07T19:45:00.000Z,450,NASA,"LC-39A, Kennedy Space Center, Florida, USA",Space Shuttle Atlantis | STS-122,StatusRetired,Success,,,false,true,2008
+6927dddbd7cf344df9014456,2009-05-11T18:01:00.000Z,450,NASA,"LC-39A, Kennedy Space Center, Florida, USA",Space Shuttle Atlantis | STS-125,StatusRetired,Success,,,false,true,2009
+6927dddbd7cf344df9014457,2009-11-16T19:28:00.000Z,450,NASA,"LC-39A, Kennedy Space Center, Florida, USA",Space Shuttle Atlantis | STS-129,StatusRetired,Success,,,false,true,2009
+6927dddbd7cf344df9014458,2010-05-14T18:20:00.000Z,450,NASA,"LC-39A, Kennedy Space Center, Florida, USA",Space Shuttle Atlantis | STS-132,StatusRetired,Success,,,false,true,2010
+6927dddbd7cf344df9014459,2011-07-08T15:29:00.000Z,450,NASA,"LC-39A, Kennedy Space Center, Florida, USA",Space Shuttle Atlantis | STS-135,StatusRetired,Success,,,false,true,2011
+6927dddbd7cf344df901445a,2009-03-15T23:43:00.000Z,450,NASA,"LC-39A, Kennedy Space Center, Florida, USA",Space Shuttle Discovery | STS-119,StatusRetired,Success,,,false,true,2009
+6927dddbd7cf344df901445b,2007-10-23T03:38:00.000Z,450,NASA,"LC-39A, Kennedy Space Center, Florida, USA",Space Shuttle Discovery | STS-120,StatusRetired,Success,,,false,true,2007
+6927dddbd7cf344df901445c,2008-05-31T21:02:00.000Z,450,NASA,"LC-39A, Kennedy Space Center, Florida, USA",Space Shuttle Discovery | STS-124,StatusRetired,Success,,,false,true,2008
+6927dddbd7cf344df901445d,2009-08-28T03:59:00.000Z,450,NASA,"LC-39A, Kennedy Space Center, Florida, USA",Space Shuttle Discovery | STS-128,StatusRetired,Success,,,false,true,2009
+6927dddbd7cf344df901445e,2010-04-05T10:21:00.000Z,450,NASA,"LC-39A, Kennedy Space Center, Florida, USA",Space Shuttle Discovery | STS-131,StatusRetired,Success,,,false,true,2010
+6927dddbd7cf344df901445f,2011-02-24T21:53:00.000Z,450,NASA,"LC-39A, Kennedy Space Center, Florida, USA",Space Shuttle Discovery | STS-133,StatusRetired,Success,,,false,true,2011
+6927dddbd7cf344df9014460,2007-08-08T22:36:00.000Z,450,NASA,"LC-39A, Kennedy Space Center, Florida, USA",Space Shuttle Endeavour | STS-118,StatusRetired,Success,,,false,true,2007
+6927dddbd7cf344df9014461,2008-03-11T06:28:00.000Z,450,NASA,"LC-39A, Kennedy Space Center, Florida, USA",Space Shuttle Endeavour | STS-123,StatusRetired,Success,,,false,true,2008
+6927dddbd7cf344df9014462,2008-11-15T00:55:00.000Z,450,NASA,"LC-39A, Kennedy Space Center, Florida, USA",Space Shuttle Endeavour | STS-126,StatusRetired,Success,,,false,true,2008
+6927dddbd7cf344df9014463,2009-07-15T22:03:00.000Z,450,NASA,"LC-39A, Kennedy Space Center, Florida, USA",Space Shuttle Endeavour | STS-127,StatusRetired,Success,,,false,true,2009
+6927dddbd7cf344df9014464,2010-02-08T09:14:00.000Z,450,NASA,"LC-39A, Kennedy Space Center, Florida, USA",Space Shuttle Endeavour | STS-130,StatusRetired,Success,,,false,true,2010
+6927dddbd7cf344df9014465,2011-05-16T12:56:00.000Z,450,NASA,"LC-39A, Kennedy Space Center, Florida, USA",Space Shuttle Endeavour | STS-134,StatusRetired,Success,,,false,true,2011
+6927dddbd7cf344df9014466,2018-08-22T21:20:00.000Z,37,Arianespace,"ELV-1 (SLV), Guiana Space Centre, French Guiana, France",Vega | ADM-Aeolus,StatusActive,Success,,,false,true,2018
+6927dddbd7cf344df9014467,2016-12-05T13:51:00.000Z,37,Arianespace,"ELV-1 (SLV), Guiana Space Centre, French Guiana, France",Vega | G??kt??rk-1A,StatusActive,Success,,,false,true,2016
+6927dddbd7cf344df9014468,2015-02-11T13:40:00.000Z,37,Arianespace,"ELV-1 (SLV), Guiana Space Centre, French Guiana, France",Vega | IXV,StatusActive,Success,,,false,true,2015
+6927dddbd7cf344df9014469,2014-04-30T01:35:00.000Z,37,Arianespace,"ELV-1 (SLV), Guiana Space Centre, French Guiana, France",Vega | KazEOSat-1,StatusActive,Success,,,false,true,2014
+6927dddbd7cf344df901446a,2012-02-13T10:00:00.000Z,37,ESA,"ELV-1 (SLV), Guiana Space Centre, French Guiana, France","Vega | Lares, AlmaSat-1 & 7 cubesats",StatusActive,Success,,,false,true,2012
+6927dddbd7cf344df901446b,2015-12-03T04:04:00.000Z,37,Arianespace,"ELV-1 (SLV), Guiana Space Centre, French Guiana, France",Vega | LISA Pathfinder,StatusActive,Success,,,false,true,2015
+6927dddbd7cf344df901446c,2017-11-08T01:42:00.000Z,37,Arianespace,"ELV-1 (SLV), Guiana Space Centre, French Guiana, France",Vega | Mohammed VI-A,StatusActive,Success,,,false,true,2017
+6927dddbd7cf344df901446d,2018-11-21T01:42:00.000Z,37,Arianespace,"ELV-1 (SLV), Guiana Space Centre, French Guiana, France",Vega | Mohammed VI-B,StatusActive,Success,,,false,true,2018
+6927dddbd7cf344df901446e,2017-08-02T01:58:00.000Z,37,Arianespace,"ELV-1 (SLV), Guiana Space Centre, French Guiana, France",Vega | OPSAT 3000 & VEN†æS,StatusActive,Success,,,false,true,2017
+6927dddbd7cf344df901446f,2016-09-16T01:43:00.000Z,37,Arianespace,"ELV-1 (SLV), Guiana Space Centre, French Guiana, France",Vega | PeruSat-1 and SkySats 4-7,StatusActive,Success,,,false,true,2016
+6927dddbd7cf344df9014470,2019-03-22T01:50:00.000Z,37,Arianespace,"ELV-1 (SLV), Guiana Space Centre, French Guiana, France",Vega | PRISMA,StatusActive,Success,,,false,true,2019
+6927dddbd7cf344df9014471,2013-05-07T02:06:00.000Z,37,Arianespace,"ELV-1 (SLV), Guiana Space Centre, French Guiana, France","Vega | Proba-V, VNREDSat-1A & ESTCube-1",StatusActive,Success,,,false,true,2013
+6927dddbd7cf344df9014472,2017-03-07T01:49:00.000Z,37,Arianespace,"ELV-1 (SLV), Guiana Space Centre, French Guiana, France",Vega | Sentinel 2B,StatusActive,Success,,,false,true,2017
+6927dddbd7cf344df9014473,2015-06-23T01:51:00.000Z,37,Arianespace,"ELV-1 (SLV), Guiana Space Centre, French Guiana, France",Vega | Sentinel-2A,StatusActive,Success,,,false,true,2015
+6927dddbd7cf344df9014474,,,,,,,,,,false,false,
